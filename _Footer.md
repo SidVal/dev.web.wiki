@@ -1,1 +1,1 @@
-SidV, aprendiendo de todo 2018 ♥ [Todos mis proyectos](https://sidval.github.io){:target="_blank"}
+SidV, aprendiendo de todo 2018 ♥ <a href="https://sidval.github.io" target="_new" title="Proyectos Open Source">Todos mis proyectos</a>
