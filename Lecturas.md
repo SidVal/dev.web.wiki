@@ -3,7 +3,7 @@ Si hay tiempo, es bueno darle una lectura a estas páginas
 # JavaScript Español
 
 * [Manual JavaScript](https://desarrolloweb.com/javascript/)
-* [https://www.todojs.com/ref/javascript/](https://www.todojs.com/ref/javascript/)
+* [Referencia de ECMAScript 5.1](https://www.todojs.com/ref/javascript/)
 * [JavaScript: The Right Way](http://jstherightway.org/es-es/)
   * Una buena referencia sobre las versiones, documentación, noticias y demás sobre JavaScript puede encontrarse en la [Red de Desarrolladores de Mozilla](https://developer.mozilla.org/es/docs/Web/JavaScript).
   * [Principios para escribir JavaScript consistente e idiomático](https://github.com/rwaldron/idiomatic.js/tree/master/translations/es_ES)
