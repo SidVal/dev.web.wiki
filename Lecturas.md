@@ -2,10 +2,9 @@ Si hay tiempo, es bueno darle una lectura a estas páginas
 
 # JavaScript Español
 
-* http://nodejskoans.com/
-* https://www.todojs.com/ref/javascript/
-* https://www.nodebeginner.org/index-es.html
-* http://jstherightway.org/es-es/
+* [Manual JavaScript](https://desarrolloweb.com/javascript/)
+* [https://www.todojs.com/ref/javascript/](https://www.todojs.com/ref/javascript/)
+* [JavaScript: The Right Way](http://jstherightway.org/es-es/)
   * Una buena referencia sobre las versiones, documentación, noticias y demás sobre JavaScript puede encontrarse en la [Red de Desarrolladores de Mozilla](https://developer.mozilla.org/es/docs/Web/JavaScript).
   * [Principios para escribir JavaScript consistente e idiomático](https://github.com/rwaldron/idiomatic.js/tree/master/translations/es_ES)
   * [Introducción a JavaScript Orientado a Objetos](https://developer.mozilla.org/es/docs/Web/JavaScript/Introducci%C3%B3n_a_JavaScript_orientado_a_objetos)
@@ -17,11 +16,23 @@ Las funciones en JavaScript son objetos de primera clase. Esto significa que las
   * [Loose Typing](http://blog.jeremymartin.name/2008/03/understanding-loose-typing-in.html) (Tipado Blando) - _Enlace en inglés_
 Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en lenguajes de scripting y/o interpretados. Para estos desarrolladores, el concepto y las implicaciones de las variables de tipado blando quizas son de segunda naturaleza. Como siempre, el crecimiento explosivo en demanda para aplicaciones web modernas, ha resultado en un crecimiento en el número de desarrolladores back-end que han tenido que meter sus manos en tecnologías del lado del cliente. Muchos de estos programadores llegan experiencia en lenguajes de tipado fuerte, tales como C# o Java, y le resultan desconocidas las libertades y las potenciales trampas envueltas en el trabajo con variables de tipado blando.
 
+***
+
+## Node
+
+* [La guía de Node en español](http://nodejskoans.com/)
+* [El Libro para Principiantes en Node.js](https://www.nodebeginner.org/index-es.html)
+
+***
+
 ## CSS
 
 ### SASS
 
 * [Manual Sass](https://desarrolloweb.com/manuales/manual-sass.html)
+
+***
+***
 
 
 # JavaScript Inglés
@@ -38,15 +49,21 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 - [Js Ebooks](https://jsbooks.revolunet.com/)
 - [How to start with JavaScript Programming](http://jugoncalv.es/blog/javascript/how-to-start-with-javascript)
 
+***
+
 ## TypeScript
   - [TypeScript Docs](https://www.typescriptlang.org/docs/home.html)
   - [TypeScript Types](https://www.typescriptlang.org/docs/handbook/basic-types.html)
+
+***
 
 ## CSS
 
 ### SASS
 
 * https://sass-lang.com/documentation/
+
+***
 
 ## MongoDB
 
