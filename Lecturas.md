@@ -25,7 +25,15 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 
 ***
 
+## HTML
+
+* [HTML a fondo](https://desarrolloweb.com/html/)
+
+***
+
 ## CSS
+
+* [Css a fondo](https://desarrolloweb.com/css/)
 
 ### SASS
 
@@ -46,7 +54,6 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 - [Code Conventions for the JavaScript](http://crockford.com/javascript/code.html)
 - [Javascript Clean Code](https://github.com/ryanmcdermott/clean-code-javascript) - Software engineering principles, from Robert C. Martin's book [Clean Code](https://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882), adapted for JavaScript.
 - [Style Guide](https://google.github.io/styleguide/javascriptguide.xml) by Google
-- [Js Ebooks](https://jsbooks.revolunet.com/)
 - [How to start with JavaScript Programming](http://jugoncalv.es/blog/javascript/how-to-start-with-javascript)
 
 ***
