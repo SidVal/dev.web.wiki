@@ -12,5 +12,13 @@
 * [Node Debug](https://marketplace.visualstudio.com/items?itemName=ms-vscode.node-debug2)
 * [CSS Peek](https://marketplace.visualstudio.com/items?itemName=pranaygp.vscode-css-peek)
 
+### Linters
+
+> A linter is a tool that provides warnings for suspicious looking code. VS Code supports linters through extensions. Linters provide warnings, errors, and light bulb actions.
+>
+> VS Code provides support for JavaScript linters, including ESLint, JSHint and StandardJS. If enabled, the JavaScript code is validated as you type and you can navigate to reported problems and fix them inside VS Code.
+
+***
+
 ## Testeadas
 * <s>[GitHub](https://marketplace.visualstudio.com/items?itemName=KnisterPeter.vscode-github)</s>
