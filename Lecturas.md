@@ -1,6 +1,6 @@
 Si hay tiempo, es bueno darle una lectura a estas páginas
 
-## En español
+# JavaScript Español
 
 * http://nodejskoans.com/
 * https://www.todojs.com/ref/javascript/
@@ -17,7 +17,14 @@ Las funciones en JavaScript son objetos de primera clase. Esto significa que las
   * [Loose Typing](http://blog.jeremymartin.name/2008/03/understanding-loose-typing-in.html) (Tipado Blando) - _Enlace en inglés_
 Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en lenguajes de scripting y/o interpretados. Para estos desarrolladores, el concepto y las implicaciones de las variables de tipado blando quizas son de segunda naturaleza. Como siempre, el crecimiento explosivo en demanda para aplicaciones web modernas, ha resultado en un crecimiento en el número de desarrolladores back-end que han tenido que meter sus manos en tecnologías del lado del cliente. Muchos de estos programadores llegan experiencia en lenguajes de tipado fuerte, tales como C# o Java, y le resultan desconocidas las libertades y las potenciales trampas envueltas en el trabajo con variables de tipado blando.
 
-## En inglés
+## CSS
+
+### SASS
+
+* [Manual Sass](https://desarrolloweb.com/manuales/manual-sass.html)
+
+
+# JavaScript Inglés
 
 - [JavaScript The Right Way](http://jstherightway.org) - An easy-to-read, quick reference for JS best practices, accepted coding standards, and links around the Web.
 - [Google JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html) - This document serves as the complete definition of Google’s coding standards for source code in the JavaScript programming language.
@@ -30,11 +37,18 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 - [Style Guide](https://google.github.io/styleguide/javascriptguide.xml) by Google
 - [Js Ebooks](https://jsbooks.revolunet.com/)
 - [How to start with JavaScript Programming](http://jugoncalv.es/blog/javascript/how-to-start-with-javascript)
-- TypeScript Readings
+
+## TypeScript
   - [TypeScript Docs](https://www.typescriptlang.org/docs/home.html)
   - [TypeScript Types](https://www.typescriptlang.org/docs/handbook/basic-types.html)
 
-### MongoDB
+## CSS
+
+### SASS
+
+* https://sass-lang.com/documentation/
+
+## MongoDB
 
 - [What is NoSQL?](https://www.mongodb.com/nosql-explained)
 - [Quick Start with Node.JS](http://mongodb.github.io/node-mongodb-native/2.2/quick-start/quick-start/)
