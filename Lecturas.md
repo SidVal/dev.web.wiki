@@ -31,6 +31,9 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 - [Js Ebooks](https://jsbooks.revolunet.com/)
 - [How to start with JavaScript Programming](http://jugoncalv.es/blog/javascript/how-to-start-with-javascript)
 
+- [TypeScript Docs](https://www.typescriptlang.org/docs/home.html)
+- [TypeScript Types](https://www.typescriptlang.org/docs/handbook/basic-types.html)
+
 ### MongoDB
 
 - [What is NoSQL?](https://www.mongodb.com/nosql-explained)
