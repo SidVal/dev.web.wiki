@@ -5,6 +5,7 @@ Si hay tiempo, es bueno darle una lectura a estas páginas
 * http://nodejskoans.com/
 * https://www.todojs.com/ref/javascript/
 * https://www.nodebeginner.org/index-es.html
+* http://jstherightway.org/es-es/
 
 ## En inglés
 
