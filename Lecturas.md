@@ -30,9 +30,9 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 - [Style Guide](https://google.github.io/styleguide/javascriptguide.xml) by Google
 - [Js Ebooks](https://jsbooks.revolunet.com/)
 - [How to start with JavaScript Programming](http://jugoncalv.es/blog/javascript/how-to-start-with-javascript)
-
-- [TypeScript Docs](https://www.typescriptlang.org/docs/home.html)
-- [TypeScript Types](https://www.typescriptlang.org/docs/handbook/basic-types.html)
+- TypeScript Readings
+  - [TypeScript Docs](https://www.typescriptlang.org/docs/home.html)
+  - [TypeScript Types](https://www.typescriptlang.org/docs/handbook/basic-types.html)
 
 ### MongoDB
 
