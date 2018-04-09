@@ -1,5 +1,13 @@
 # [VS Code](https://code.visualstudio.com/)
 
+* [User and Workspace Settings](https://code.visualstudio.com/docs/getstarted/settings)
+* [Visual Studio Code Tips and Tricks](https://code.visualstudio.com/docs/getstarted/tips-and-tricks)
+* [JavaScript in VS Code](https://code.visualstudio.com/docs/languages/javascript)
+* [Editing TypeScript](https://code.visualstudio.com/docs/languages/typescript)
+* [Node.js tutorial in VS Code](https://code.visualstudio.com/docs/nodejs/nodejs-tutorial)
+* [Using Angular in VS Code](https://code.visualstudio.com/docs/nodejs/angular-tutorial)
+* [Markdown and VS Code](https://code.visualstudio.com/docs/languages/markdown)
+
 ## Extensiones a probar
 
 * [Rest](https://marketplace.visualstudio.com/items?itemName=humao.rest-client)
