@@ -87,3 +87,10 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 - [Quick Start with Node.JS](http://mongodb.github.io/node-mongodb-native/2.2/quick-start/quick-start/)
 - [Introduction to MongoDB](https://docs.mongodb.com/manual/introduction/)
 - [Reference](https://docs.mongodb.com/manual/reference/)
+
+***
+
+### Others
+
+- [Web Fundamentals](https://developers.google.com/web/fundamentals/)
+
