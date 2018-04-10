@@ -21,3 +21,4 @@
 - [Introducción a JavaScript - Javier Eguíluz Pérez - **PDF**](http://www.jesusda.com/docs/ebooks/introduccion_javascript.pdf)
 - [Manual de JavaScript - Jose Antonio Rodríguez - **PDF**](https://www.pdf-manual.es/descargar-145)
 - [Manual Práctico de JavaScript - **PDF**](https://masterkarmona.files.wordpress.com/2015/08/manual_de_javascript.pdf)
+- [Fundamentos de jQuery - **PDF**](https://github.com/leandono/librojquery/blob/master/libro/pdf/Fundamentos_de_jQuery.pdf)
