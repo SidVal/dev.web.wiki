@@ -1,7 +1,7 @@
 # Ebooks en Inglés
 
 - [Js Ebooks](https://jsbooks.revolunet.com/)
-- [Mastering Node - PDF](http://github.com/visionmedia/masteringnode/raw/master/book.pdf)
+- [Mastering Node - **PDF**](http://github.com/visionmedia/masteringnode/raw/master/book.pdf)
 - [Programming Notes for Professionals books](http://books.goalkicker.com/)
   - [Node.JS® Notes for Professionals book](http://books.goalkicker.com/NodeJSBook)
   - [MongoDB® Notes for Professionals book](http://books.goalkicker.com/MongoDBBook)
@@ -15,3 +15,9 @@
   - [React JS Notes for Professionals book](http://books.goalkicker.com/ReactJSBook)
   - [Git® Notes for Professionals book](http://books.goalkicker.com/GitBook)
 
+# Ebooks en Español
+
+- [CSS3 y JavaScript avanzado - Jordi Collell Puig - **PDF**](https://www.exabyteinformatica.com/uoc/Informatica/Tecnologias_y_herramientas_para_el_desarrollo_web/Tecnologias_y_herramientas_para_el_desarrollo_web_(Modulo_1).pdf)
+- [Introducción a JavaScript - Javier Eguíluz Pérez - **PDF**](http://www.jesusda.com/docs/ebooks/introduccion_javascript.pdf)
+- [Manual de JavaScript - Jose Antonio Rodríguez - **PDF**](https://www.pdf-manual.es/descargar-145)
+- [Manual Práctico de JavaScript - **PDF**](https://masterkarmona.files.wordpress.com/2015/08/manual_de_javascript.pdf)
