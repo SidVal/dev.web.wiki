@@ -43,6 +43,13 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 * [Manual Sass](https://desarrolloweb.com/manuales/manual-sass.html)
 
 ***
+
+# Más información
+
+* [Habilitación de HTTPS en tus servidores](https://developers.google.com/web/fundamentals/security/encrypt-in-transit/enable-https)
+* [Política de seguridad de contenido](https://developers.google.com/web/fundamentals/security/csp/)
+
+***
 ***
 
 
@@ -95,4 +102,5 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 ### Others
 
 - [Web Fundamentals](https://developers.google.com/web/fundamentals/)
+- [Glossary](https://developers.google.com/web/fundamentals/glossary)
 
