@@ -1,0 +1,9 @@
+¡Cómo empieza la locura y dónde termina!
+
+* 28/03/18 - Email: NUEVO LANZAMIENTO DE CURSOS Y DIPLOMATURAS
+* 29/03/18 - Email: Solicito información sobre la Diplomatura: `http://educacionadistancia.frc.utn.edu.ar/courses/diplomado_desarrollo_web/`
+* 04/04/18 - Email: Responden a la solicitud con mucha información
+* 07/04/18 - Voy a la presentación con Cristian en la UTN, conozco al profesor, y otros cursos disponibles.
+* 09/04/18 - Me inscribo al curso, y contacto al profesor para comunicarle la decisión para ver si hay material de estudio que pueda ir leyendo =)
+* 10/04/18 - Email: responde el profesor, actualizo [Wiki de Ebooks en español](https://github.com/SidVal/dev.web/wiki/Ebooks#ebooks-en-espa%C3%B1ol)
+* 11/04/18 - Entre la millonada de enlaces en español que tengo para lectura, me gustó este: [**Primeros pasos en la Web**](https://developer.mozilla.org/es/docs/Learn/Getting_started_with_the_web).
