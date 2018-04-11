@@ -30,6 +30,14 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 
 ***
 
+## Express
+
+>[Express](http://expressjs.com/) es un framework web veloz, no dogmático, flexible y minimalista para Node.js (Node es un entorno sin explorador web para ejecutar JavaScript). Proporciona un conjunto de características robusto para aplicaciones web y móviles y entrega valiosos métodos de utilidades HTTP y middleware.
+>
+> _Fuente [developer.mozilla.org/.../Server-side/Primeros_pasos/Web_frameworks](https://developer.mozilla.org/es/docs/Learn/Server-side/Primeros_pasos/Web_frameworks)_
+
+***
+
 ## HTML
 
 >Para construir websites, debes conocer sobre HTML — ésta es la tecnología fundamental usada para definir la estructura de una página web. El HTML es usado para especificar si el contenido de la web debe ser reconocido como un párrafo, una lista, un título, un enlace, una imagen, un reproductor multimedia, un formulario o uno de muchos otros elementos disponibles, o incluso un nuevo elemento que se defina.
