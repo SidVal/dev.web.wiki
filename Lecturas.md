@@ -2,6 +2,8 @@ Si hay tiempo, es bueno darle una lectura a estas páginas
 
 # JavaScript Español
 
+* [Fundamentos de JavaScript](https://developer.mozilla.org/es/docs/Learn/Getting_started_with_the_web/JavaScript_basics)
+* [Guía de JavaScript](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide)
 * [Manual JavaScript](https://desarrolloweb.com/javascript/)
 * [Referencia de ECMAScript 5.1](https://www.todojs.com/ref/javascript/)
 * [JavaScript: The Right Way](http://jstherightway.org/es-es/)
@@ -34,7 +36,6 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 >
 >_Fuente: [HTML](https://developer.mozilla.org/es/docs/Learn/HTML)_ **Nota**, la guía en inglés es mucho más completa: [_Learning HTML: Guides and tutorials_](https://developer.mozilla.org/en-US/docs/Learn/HTML)
 
-* 
 * [HTML a fondo](https://desarrolloweb.com/html/)
 
 ***
@@ -63,6 +64,10 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 
 # JavaScript Inglés
 
+- [JavaScript basics](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics)
+  - [JavaScript data types and data structures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
+  - [Expressions and operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators)
+- [JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
 - [JavaScript The Right Way](http://jstherightway.org) - An easy-to-read, quick reference for JS best practices, accepted coding standards, and links around the Web.
 - [Google JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html) - This document serves as the complete definition of Google’s coding standards for source code in the JavaScript programming language.
 - [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript) - A mostly reasonable approach to JavaScript.
@@ -98,9 +103,18 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 
 ## CSS
 
+* [Learn to style HTML using CSS](https://developer.mozilla.org/en-US/docs/Learn/CSS)
+* [Selectors](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_started/Selectors)
+
 ### SASS
 
 * https://sass-lang.com/documentation/
+
+### Responsive
+
+* Responsive >> [Progressive web apps](https://developer.mozilla.org/en-US/Apps/Progressive)
+
+  Progressive web apps (PWAs) take traditional web sites/applications — with all of the advantages the web brings — and add a number of features that give them many of the user experience advantages of native apps. This set of docs tells you all you need to know.
 
 ***
 
@@ -116,5 +130,6 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 ### Others
 
 - [Web Fundamentals](https://developers.google.com/web/fundamentals/)
+- [What are browser developer tools?](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_are_browser_developer_tools)
 - [Glossary](https://developers.google.com/web/fundamentals/glossary)
 
