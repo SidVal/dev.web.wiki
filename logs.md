@@ -11,4 +11,4 @@
   * Ediciones al Wiki:lecturas
   * Fin del artículo completo de "Primeros Pasos"; [último artículo](https://developer.mozilla.org/es/docs/Learn/Getting_started_with_the_web/C%C3%B3mo_funciona_la_Web).
   * Arranco: ["**Primeros Pasos en la Programación de Lado-Servidor**"](https://developer.mozilla.org/es/docs/Learn/Server-side/Primeros_pasos)
-* [Última lectura](https://developer.mozilla.org/es/docs/Learn/Server-side/Primeros_pasos/Vision_General_Cliente_Servidor)
+* [Última lectura](https://developer.mozilla.org/es/docs/Learn/Server-side/Primeros_pasos/seguridad_sitios_web)
