@@ -30,6 +30,11 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 
 ## HTML
 
+>Para construir websites, debes conocer sobre HTML — ésta es la tecnología fundamental usada para definir la estructura de una página web. El HTML es usado para especificar si el contenido de la web debe ser reconocido como un párrafo, una lista, un título, un enlace, una imagen, un reproductor multimedia, un formulario o uno de muchos otros elementos disponibles, o incluso un nuevo elemento que se defina.
+>
+>_Fuente: [HTML](https://developer.mozilla.org/es/docs/Learn/HTML)_ **Nota**, la guía en inglés es mucho más completa: [_Learning HTML: Guides and tutorials_](https://developer.mozilla.org/en-US/docs/Learn/HTML)
+
+* 
 * [HTML a fondo](https://desarrolloweb.com/html/)
 
 ***
@@ -46,8 +51,11 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 
 # Más información
 
+* [w3c España](https://www.w3c.es/): La principal actividad del W3C es desarrollar protocolos y directrices que aseguren el crecimiento de la Web a largo plazo. Los estándares del W3C definen las partes claves que hacen que la World Wide Web funcione.
 * [Habilitación de HTTPS en tus servidores](https://developers.google.com/web/fundamentals/security/encrypt-in-transit/enable-https)
 * [Política de seguridad de contenido](https://developers.google.com/web/fundamentals/security/csp/)
+* [Accesibilidad Web](https://developer.mozilla.org/es/docs/Web/Accesibilidad)
+* [WAI](https://www.w3c.es/Traducciones/es/WAI/intro/accessibility): estrategias, pautas, recursos para hacer la Web accesible a personas con discapacidad
 
 ***
 ***
@@ -79,6 +87,12 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 
 - [Node](https://nodejs.org/en/)
 - [Mastering Node](http://visionmedia.github.io/masteringnode/book.html) - _Incomplete_
+
+***
+
+## HTML
+
+* [Learning HTML: Guides and tutorials](https://developer.mozilla.org/en-US/docs/Learn/HTML)
 
 ***
 
