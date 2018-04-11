@@ -1,6 +1,6 @@
-# Aprender Desarrollo Web de Cero
+# Aprender Desarrollo Web sin morir en el intento
 
-Al costado derecho de ésta página tienes un menú de navegación -->
+Al costado derecho de ésta página tienes un menú de navegación **---------->**
 
 Si te interesa seguir gente en GitHub:
 
