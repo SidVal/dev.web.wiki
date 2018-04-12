@@ -16,9 +16,19 @@
 
   Para ser una introducción es bastante avanzado, maneja una serie de conceptos -que para mí no serían de introducción, los mencionaré para recordar: [middleware](http://expressjs.com/en/resources/middleware.html), _opinionated_ (traducido como dogmático), [app](https://expressjs.com/en/4x/api.html#app), [modules](https://nodejs.org/api/modules.html#modules_modules), asynchronous APIs, [async](https://www.npmjs.com/package/async), [promises](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), [callback functions](http://fredkschott.com/post/2014/03/understanding-error-first-callbacks-in-node-js), [route handlers](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/routes), [response-methods](https://expressjs.com/en/guide/routing.html#response-methods), [express-router](http://expressjs.com/en/guide/routing.html#express-router), [Serving static files](http://expressjs.com/en/4x/api.html#express.static), [Error Handling](http://expressjs.com/en/guide/error-handling.html), [Database Integration](https://expressjs.com/en/guide/database-integration.html), [views: template engines](https://github.com/expressjs/express/wiki#template-engines), y [MVC architecture](https://developer.mozilla.org/en-US/Apps/Fundamentals/Modern_web_app_architecture/MVC_architecture)
 
-  - Arranco y termino: [Setting up a Node development environment](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/development_environment) - _task[repasar]_
+  - Arranco y termino: [Setting up a Node development environment](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/development_environment) - _task[**repasar**]_
   - Arranco y termino: [Express Tutorial: The Local Library website](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/Tutorial_local_library_website) - No es tan necesario, es un ejemplo de un sitio web, y el [código está aquí en GitHub](https://github.com/mdn/express-locallibrary-tutorial)
   - Arranco: [Express Tutorial Part 2: Creating a skeleton website](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/skeleton_website)
-      Desde acá en adelante parecen ser todos tutoriales prácticos; no los voy a leer ahora. [ver wiki:lecturas[#express-tutorials](https://github.com/SidVal/dev.web/wiki/Lecturas#express-tutorials)] - _task[repasar]_
+      Desde acá en adelante parecen ser todos tutoriales prácticos; no los voy a leer ahora. [ver wiki:lecturas[#express-tutorials](https://github.com/SidVal/dev.web/wiki/Lecturas#express-tutorials)] - _task[**repasar**]_
+  - Repaso: [Iniciando en HTML](https://developer.mozilla.org/es/docs/Learn/HTML/Introduccion_a_HTML/iniciar)
+    - Repaso: [¿Qué hay en la cabecera? Metadatos en HTML](https://developer.mozilla.org/es/docs/Learn/HTML/Introduccion_a_HTML/Metados_en)
+    - Repaso: [Textos fundamentales HTML](https://developer.mozilla.org/es/docs/Learn/HTML/Introduccion_a_HTML/texto)
+    - Repaso: [Creando hipervínculos](https://developer.mozilla.org/es/docs/Learn/HTML/Introduccion_a_HTML/Creating_hyperlinks) - Nuevo, no sabía que el `a href` tenía un atributo [`download`](https://www.w3schools.com/tags/att_a_download.asp).
+    - Repaso: [Advanced text formatting](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Advanced_text_formatting) - Nuevo, ver cómo se usan las "**description list**" para diferenciarlas de las listas bullets (`ul` y `ol`). Leer también la parte de **Quotations**. Marking up contact details; Representing computer code; Marking up times and dates. - _task[**repasar**]_
+    - Repaso: [Document and website structure](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Document_and_website_structure)
+    - Repaso: [Debugging HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Debugging_HTML)
+    - Repaso: [Marking up a letter](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Marking_up_a_letter)
+    - Repaso: [Structuring a page of content](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Structuring_a_page_of_content)
+  - Repaso: [Multimedia and embedding](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding)
 
-* [Última lectura](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/skeleton_website)
+* [Última lectura](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)
