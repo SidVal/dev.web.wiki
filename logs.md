@@ -32,5 +32,6 @@
   - Repaso: [Multimedia and embedding](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding)
 
 * 16/04/18 - Actualizo [Wiki:Herramientas](https://github.com/SidVal/dev.web/wiki/Herramientas), agrego sitios web interesantes para agregar [Colores](https://github.com/SidVal/dev.web/wiki/Herramientas#colors)
+  - Retomo: https://www.codecademy.com/learn/introduction-to-javascript
 
 * [Última lectura](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)
