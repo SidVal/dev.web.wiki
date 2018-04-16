@@ -35,5 +35,7 @@
   - Retomo prácticos básicos: https://www.codecademy.com/learn/introduction-to-javascript
   - Repaso: [Introduction to CSS layout](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Introduction)
   - Repaso: [Floats](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Floats)
+  - Repaso: [Html Forms](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms)
+  - Repaso: [How to structure an HTML form](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/How_to_structure_an_HTML_form)
 
 * [Última lectura](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)
