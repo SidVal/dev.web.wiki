@@ -4,7 +4,7 @@ Al costado derecho de ésta página tienes un menú de navegación **---------->
 
 ## Aprender GitHub
 
-Si te interesa toda esta movida de la programación, la comunidad GitHub es todo ésto que estás leyendo y mucho más. Te invito a un [**curso gratis en español, para que aprendas a usar GitHub**](https://services.github.com/on-demand/intro-to-github/es/). (No te arrepentirás)
+Si te interesa toda esta movida de la programación, la comunidad GitHub es todo ésto que estás leyendo y mucho más. Te invito a un [**curso gratis en español, para que aprendas a usar GitHub**](https://services.github.com/on-demand/intro-to-github/es/).
 
 ### A quién seguir
 
