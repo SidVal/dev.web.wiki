@@ -1,0 +1,13 @@
+Es realmente impresionante lo que ésta comunidad logra., y la cantidad de información que tiene el sitio web github.com
+
+Ésta wiki intentará curar contenido, no a modo de Awesome List, pero se irá depurando y ampliando a medida que vaya avanzando en el curso. Al final del curso veré si hago una "Awesome List" o qué sale de todo ésto.
+
+Como la mayor parte del contenido está en inglés, la siguiente lista de enlaces será en dicho idioma.
+Se destacará en lista aparte el contenido en español.
+
+***
+
+## bootstrap
+
+* https://github.com/twbs/bootstrap
+
