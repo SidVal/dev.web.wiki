@@ -11,3 +11,6 @@ Se destacará en lista aparte el contenido en español.
 
 * https://github.com/twbs/bootstrap
 
+## typescript
+
+* [DefinitelyTyped](https://github.com/DefinitelyTyped)
