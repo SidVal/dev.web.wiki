@@ -90,6 +90,8 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 - [Javascript Clean Code](https://github.com/ryanmcdermott/clean-code-javascript) - Software engineering principles, from Robert C. Martin's book [Clean Code](https://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882), adapted for JavaScript.
 - [Style Guide](https://google.github.io/styleguide/javascriptguide.xml) by Google
 - [How to start with JavaScript Programming](http://jugoncalv.es/blog/javascript/how-to-start-with-javascript)
+- http://docs.w3cub.com/javascript/
+- https://devdocs.io/javascript/
 
 ***
 
