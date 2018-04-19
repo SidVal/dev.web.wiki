@@ -164,4 +164,5 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 - [Web Fundamentals](https://developers.google.com/web/fundamentals/)
 - [What are browser developer tools?](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_are_browser_developer_tools)
 - [Glossary](https://developers.google.com/web/fundamentals/glossary)
+- [Setup Jekyll Github CloudFlare SSL](https://hackernoon.com/how-to-setup-your-jekyll-website-with-free-web-hosting-ssl-and-a-custom-domain-4056ff862ca1)
 
