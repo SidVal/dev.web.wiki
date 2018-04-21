@@ -40,4 +40,6 @@
 
 * 17/04/18 - Se crea [Wiki:GitHub](https://github.com/SidVal/dev.web/wiki/GitHub)
 
+* 21/04/18 - Primera clase presencial en la UTN. Se crea, edita y publica `clase1.md`
+
 * [Última lectura](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)
