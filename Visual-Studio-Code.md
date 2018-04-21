@@ -1,5 +1,7 @@
 # [VS Code](https://code.visualstudio.com/)
 
+Tener en cuenta [**atajos del teclado**](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf)
+
 * [User and Workspace Settings](https://code.visualstudio.com/docs/getstarted/settings)
 * [Visual Studio Code Tips and Tricks](https://code.visualstudio.com/docs/getstarted/tips-and-tricks)
 * [JavaScript in VS Code](https://code.visualstudio.com/docs/languages/javascript)
@@ -19,6 +21,9 @@
 * [Bootstrap 4, Font awesome 4, Font Awesome 5 Free & Pro snippets](https://marketplace.visualstudio.com/items?itemName=thekalinga.bootstrap4-vscode)
 * [Node Debug](https://marketplace.visualstudio.com/items?itemName=ms-vscode.node-debug2)
 * [CSS Peek](https://marketplace.visualstudio.com/items?itemName=pranaygp.vscode-css-peek)
+* AutoTag Rename
+* Color Info
+* 
 
 ### Linters
 
