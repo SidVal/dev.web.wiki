@@ -41,5 +41,6 @@
 * 17/04/18 - Se crea [Wiki:GitHub](https://github.com/SidVal/dev.web/wiki/GitHub)
 
 * 21/04/18 - Primera clase presencial en la UTN. Se crea, edita y publica `clase1.md`
+  - Leer lo [básico de selectores](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Selectors) para comprender las diferencias entre `id`y `class` que se usa mucho en CSS.
 
-* [Última lectura](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)
+* [Última lectura](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Selectors)
