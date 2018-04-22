@@ -90,7 +90,6 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 - [Javascript Clean Code](https://github.com/ryanmcdermott/clean-code-javascript) - Software engineering principles, from Robert C. Martin's book [Clean Code](https://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882), adapted for JavaScript.
 - [Style Guide](https://google.github.io/styleguide/javascriptguide.xml) by Google
 - [How to start with JavaScript Programming](http://jugoncalv.es/blog/javascript/how-to-start-with-javascript)
-- http://docs.w3cub.com/javascript/
 - https://devdocs.io/javascript/
 
 ***
@@ -162,7 +161,10 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 ### Others
 
 - [Web Fundamentals](https://developers.google.com/web/fundamentals/)
+- [Introduction to Web Accessibility](https://webaim.org/intro/)
 - [What are browser developer tools?](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_are_browser_developer_tools)
+- [Using ARIA in html](https://www.w3.org/TR/aria-in-html/)
 - [Glossary](https://developers.google.com/web/fundamentals/glossary)
 - [Setup Jekyll Github CloudFlare SSL](https://hackernoon.com/how-to-setup-your-jekyll-website-with-free-web-hosting-ssl-and-a-custom-domain-4056ff862ca1)
+- https://devdocs.io/ 
 
