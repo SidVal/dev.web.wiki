@@ -1,17 +1,20 @@
-¡Cómo empieza la locura y dónde termina!
+* 22/04/18 - Organización de éste log, cambio orden de fechas (lo más nuevo primero, hacia lo más antiguo).
+  - Edito Wiki:Lecturas para agregar tres sitios web generales (en inglés).
 
-* 28/03/18 - Email: NUEVO LANZAMIENTO DE CURSOS Y DIPLOMATURAS
-* 29/03/18 - Email: Solicito información sobre la Diplomatura: `http://educacionadistancia.frc.utn.edu.ar/courses/diplomado_desarrollo_web/`
-* 04/04/18 - Email: Responden a la solicitud con mucha información
-* 07/04/18 - Voy a la presentación con Cristian en la UTN, conozco al profesor, y otros cursos disponibles.
-* 09/04/18 - Me inscribo al curso, y contacto al profesor para comunicarle la decisión para ver si hay material de estudio que pueda ir leyendo =)
-* 10/04/18 - Email: responde el profesor, actualizo [Wiki de Ebooks en español](https://github.com/SidVal/dev.web/wiki/Ebooks#ebooks-en-espa%C3%B1ol)
-* 11/04/18 - Entre la millonada de enlaces en español que tengo para [**lectura**](https://github.com/SidVal/dev.web/wiki/Lecturas), me gustó este: [**Primeros pasos en la Web**](https://developer.mozilla.org/es/docs/Learn/Getting_started_with_the_web).
-  * Recomiendan entre otros [_programas básicos_](https://developer.mozilla.org/es/docs/Learn/Getting_started_with_the_web/Instalacion_de_software_basico), tener instalado [_GruntJs_](https://gruntjs.com/)
-  * Ediciones al Wiki:lecturas
-  * Fin del artículo completo de "Primeros Pasos"; [último artículo](https://developer.mozilla.org/es/docs/Learn/Getting_started_with_the_web/C%C3%B3mo_funciona_la_Web).
-  * Arranco y termino: ["**Primeros Pasos en la Programación de Lado-Servidor**"](https://developer.mozilla.org/es/docs/Learn/Server-side/Primeros_pasos)
-  * Arranco: [Express Web Framework (Node.js/JavaScript)](https://developer.mozilla.org/es/docs/Learn/Server-side/Express_Nodejs)
+* [Última lectura web](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Selectors)
+
+* 21/04/18 - Primera clase presencial en la UTN. Se crea, edita y publica `clase1.md`
+  - Leer lo [básico de selectores](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Selectors) para comprender las diferencias entre `id`y `class` que se usa mucho en CSS.
+
+* 17/04/18 - Se crea [Wiki:GitHub](https://github.com/SidVal/dev.web/wiki/GitHub)
+
+* 16/04/18 - Actualizo [Wiki:Herramientas](https://github.com/SidVal/dev.web/wiki/Herramientas), agrego sitios web interesantes para agregar [Colores](https://github.com/SidVal/dev.web/wiki/Herramientas#colors)
+  - Retomo prácticos básicos: https://www.codecademy.com/learn/introduction-to-javascript
+  - Repaso: [Introduction to CSS layout](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Introduction)
+  - Repaso: [Floats](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Floats)
+  - Repaso: [Html Forms](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms)
+  - Repaso: [How to structure an HTML form](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/How_to_structure_an_HTML_form)
+
 * 12/04/18 - Del artículo Express Web Framework (Node.js/Javascript) que empecé ayer, está parcialmente traducido, la página indica que está en traducción, así que la intro la estoy leyendo directamente en inglés: [Express/Node introduction](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/Introduction)
 
   Para ser una introducción es bastante avanzado, maneja una serie de conceptos -que para mí no serían de introducción, los mencionaré para recordar: [middleware](http://expressjs.com/en/resources/middleware.html), _opinionated_ (traducido como dogmático), [app](https://expressjs.com/en/4x/api.html#app), [modules](https://nodejs.org/api/modules.html#modules_modules), asynchronous APIs, [async](https://www.npmjs.com/package/async), [promises](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise), [callback functions](http://fredkschott.com/post/2014/03/understanding-error-first-callbacks-in-node-js), [route handlers](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/routes), [response-methods](https://expressjs.com/en/guide/routing.html#response-methods), [express-router](http://expressjs.com/en/guide/routing.html#express-router), [Serving static files](http://expressjs.com/en/4x/api.html#express.static), [Error Handling](http://expressjs.com/en/guide/error-handling.html), [Database Integration](https://expressjs.com/en/guide/database-integration.html), [views: template engines](https://github.com/expressjs/express/wiki#template-engines), y [MVC architecture](https://developer.mozilla.org/en-US/Apps/Fundamentals/Modern_web_app_architecture/MVC_architecture)
@@ -31,16 +34,25 @@
     - Repaso: [Structuring a page of content](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Structuring_a_page_of_content)
   - Repaso: [Multimedia and embedding](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding)
 
-* 16/04/18 - Actualizo [Wiki:Herramientas](https://github.com/SidVal/dev.web/wiki/Herramientas), agrego sitios web interesantes para agregar [Colores](https://github.com/SidVal/dev.web/wiki/Herramientas#colors)
-  - Retomo prácticos básicos: https://www.codecademy.com/learn/introduction-to-javascript
-  - Repaso: [Introduction to CSS layout](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Introduction)
-  - Repaso: [Floats](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Floats)
-  - Repaso: [Html Forms](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms)
-  - Repaso: [How to structure an HTML form](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/How_to_structure_an_HTML_form)
+* 11/04/18 - Entre la millonada de enlaces en español que tengo para [**lectura**](https://github.com/SidVal/dev.web/wiki/Lecturas), me gustó este: [**Primeros pasos en la Web**](https://developer.mozilla.org/es/docs/Learn/Getting_started_with_the_web).
+  * Recomiendan entre otros [_programas básicos_](https://developer.mozilla.org/es/docs/Learn/Getting_started_with_the_web/Instalacion_de_software_basico), tener instalado [_GruntJs_](https://gruntjs.com/)
+  * Ediciones al Wiki:lecturas
+  * Fin del artículo completo de "Primeros Pasos"; [último artículo](https://developer.mozilla.org/es/docs/Learn/Getting_started_with_the_web/C%C3%B3mo_funciona_la_Web).
+  * Arranco y termino: ["**Primeros Pasos en la Programación de Lado-Servidor**"](https://developer.mozilla.org/es/docs/Learn/Server-side/Primeros_pasos)
+  * Arranco: [Express Web Framework (Node.js/JavaScript)](https://developer.mozilla.org/es/docs/Learn/Server-side/Express_Nodejs)
 
-* 17/04/18 - Se crea [Wiki:GitHub](https://github.com/SidVal/dev.web/wiki/GitHub)
+* 10/04/18 - Email: responde el profesor, actualizo [Wiki de Ebooks en español](https://github.com/SidVal/dev.web/wiki/Ebooks#ebooks-en-espa%C3%B1ol)
 
-* 21/04/18 - Primera clase presencial en la UTN. Se crea, edita y publica `clase1.md`
-  - Leer lo [básico de selectores](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Selectors) para comprender las diferencias entre `id`y `class` que se usa mucho en CSS.
+* 09/04/18 - Me inscribo al curso, y contacto al profesor para comunicarle la decisión para ver si hay material de estudio que pueda ir leyendo =)
 
-* [Última lectura](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Selectors)
+* 07/04/18 - Voy a la presentación con Cristian en la UTN, conozco al profesor, y otros cursos disponibles.
+
+* 04/04/18 - Email: Responden a la solicitud con mucha información
+
+* 29/03/18 - Email: Solicito información sobre la Diplomatura: `http://educacionadistancia.frc.utn.edu.ar/courses/diplomado_desarrollo_web/`
+
+* 28/03/18 - Email: NUEVO LANZAMIENTO DE CURSOS Y DIPLOMATURAS
+
+***
+
+> ¡Cómo empieza la locura y dónde termina!
