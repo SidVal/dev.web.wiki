@@ -1,8 +1,10 @@
+* 23/04/18 - Arrancamos con algunos [issues](https://github.com/SidVal/dev.web/issues) 😆 para organizar mejor todo ésto. 
+
+* [Última lectura web](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Selectors)
+
 * 22/04/18 - Organización de éste log, cambio orden de fechas (lo más nuevo primero, hacia lo más antiguo).
   - Edito Wiki:Lecturas para agregar tres sitios web generales (en inglés).
   - Se documenta con [Docsify.js](https://docsify.js.org/#/) bajo `/docs` en modo local, y se publicará aquí en GitHub Pages.
-
-* [Última lectura web](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Selectors)
 
 * 21/04/18 - Primera clase presencial en la UTN. Se crea, edita y publica `clase1.md`
   - Leer lo [básico de selectores](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Selectors) para comprender las diferencias entre `id`y `class` que se usa mucho en CSS.
