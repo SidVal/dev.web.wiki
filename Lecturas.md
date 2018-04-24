@@ -136,6 +136,7 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 
 * [Learn to style HTML using CSS](https://developer.mozilla.org/en-US/docs/Learn/CSS)
 * [Selectors](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_started/Selectors)
+* [Getting Started with CSS Shapes](https://www.html5rocks.com/en/tutorials/shapes/getting-started/)
 
 ### SASS
 
