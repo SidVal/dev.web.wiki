@@ -1,6 +1,7 @@
 # Ebooks en Inglés
 
 - [Js Ebooks](https://jsbooks.revolunet.com/)
+- [javascript-ebooks](https://github.com/transidai1705/javascript-ebooks)
 - [Mastering Node - **PDF**](http://github.com/visionmedia/masteringnode/raw/master/book.pdf)
 - [Programming Notes for Professionals books](http://books.goalkicker.com/)
   - [Node.JS® Notes for Professionals book](http://books.goalkicker.com/NodeJSBook)
