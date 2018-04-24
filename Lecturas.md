@@ -169,3 +169,7 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 - [Setup Jekyll Github CloudFlare SSL](https://hackernoon.com/how-to-setup-your-jekyll-website-with-free-web-hosting-ssl-and-a-custom-domain-4056ff862ca1)
 - https://devdocs.io/ 
 
+#### SEO
+
+- [JavaScript Framework SEO](https://builtvisible.com/javascript-framework-seo/)
+- [MicroData, JSON-LD & Schema.org Rich Snippets](https://builtvisible.com/micro-data-schema-org-guide-generating-rich-snippets/)
