@@ -31,7 +31,21 @@ Tener en cuenta [**atajos del teclado**](https://code.visualstudio.com/shortcuts
 >
 > VS Code provides support for JavaScript linters, including ESLint, JSHint and StandardJS. If enabled, the JavaScript code is validated as you type and you can navigate to reported problems and fix them inside VS Code.
 
+* [markdownlint](https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint); es excelente. Permite personalización de las reglas, ver [este issue y su solución](https://github.com/SidVal/dev.web/issues/2#issue-316760917)
+* JsLint
+
 ***
 
 ## Testeadas
 * <s>[GitHub](https://marketplace.visualstudio.com/items?itemName=KnisterPeter.vscode-github)</s>
+
+***
+
+## Tips a probar
+
+* Sugerencias o atajos: <kbd>Ctrl</kbd>+<kbd>Espacio</kbd> | Leer [cómo crear tus propios atajos](https://code.visualstudio.com/docs/editor/userdefinedsnippets).
+* Buscar referencias, primero doble clic a una palabra, luego <kbd>F4</kbd> para buscar y <kbd>Shift</kbd>+<kbd>F4</kbd> para ir saltando entre las referencias.
+* Cambiar entre vistas: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd>
+* Paleta de Comandos: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>
+* Abrir Workspace Settings: <kbd>Ctrl</kbd>+<kbd>,</kbd> | Leer sobre [settings](https://code.visualstudio.com/docs/getstarted/settings)
+* En `CSS`, si presionas <kbd>Ctrl</kbd>+<kbd>Shif</kbd>t+<kbd>O</kbd> ...
