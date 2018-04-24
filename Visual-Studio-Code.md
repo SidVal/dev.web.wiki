@@ -1,6 +1,17 @@
 # [VS Code](https://code.visualstudio.com/)
 
+## Tips a probar
+
+* Sugerencias o atajos: <kbd>Ctrl</kbd>+<kbd>Espacio</kbd> | Leer [cómo crear tus propios atajos](https://code.visualstudio.com/docs/editor/userdefinedsnippets).
+* Buscar referencias, primero doble clic a una palabra, luego <kbd>F4</kbd> para buscar y <kbd>Shift</kbd>+<kbd>F4</kbd> para ir saltando entre las referencias.
+* Cambiar entre vistas: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd>
+* Paleta de Comandos: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>
+* Abrir Workspace Settings: <kbd>Ctrl</kbd>+<kbd>,</kbd> | Leer sobre [settings](https://code.visualstudio.com/docs/getstarted/settings)
+* En `CSS`, si presionas <kbd>Ctrl</kbd>+<kbd>Shif</kbd>t+<kbd>O</kbd> ...
+
 Tener en cuenta [**atajos del teclado**](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf)
+
+## Lecturas varias
 
 * [User and Workspace Settings](https://code.visualstudio.com/docs/getstarted/settings)
 * [Visual Studio Code Tips and Tricks](https://code.visualstudio.com/docs/getstarted/tips-and-tricks)
@@ -36,16 +47,8 @@ Tener en cuenta [**atajos del teclado**](https://code.visualstudio.com/shortcuts
 
 ***
 
-## Testeadas
+## Testeadas y eliminadas
 * <s>[GitHub](https://marketplace.visualstudio.com/items?itemName=KnisterPeter.vscode-github)</s>
 
 ***
 
-## Tips a probar
-
-* Sugerencias o atajos: <kbd>Ctrl</kbd>+<kbd>Espacio</kbd> | Leer [cómo crear tus propios atajos](https://code.visualstudio.com/docs/editor/userdefinedsnippets).
-* Buscar referencias, primero doble clic a una palabra, luego <kbd>F4</kbd> para buscar y <kbd>Shift</kbd>+<kbd>F4</kbd> para ir saltando entre las referencias.
-* Cambiar entre vistas: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd>
-* Paleta de Comandos: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>
-* Abrir Workspace Settings: <kbd>Ctrl</kbd>+<kbd>,</kbd> | Leer sobre [settings](https://code.visualstudio.com/docs/getstarted/settings)
-* En `CSS`, si presionas <kbd>Ctrl</kbd>+<kbd>Shif</kbd>t+<kbd>O</kbd> ...
