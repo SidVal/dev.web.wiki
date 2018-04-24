@@ -1,6 +1,7 @@
 * 23/04/18 - Arrancamos con algunos [issues](https://github.com/SidVal/dev.web/issues) 😆 para organizar mejor todo ésto. 
+  - Agrego Wiki:Lecturas sobre CSS (en inglés)
 
-* [Última lectura web](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Selectors)
+* [Última lectura web](https://www.html5rocks.com/en/tutorials/shapes/getting-started/)
 
 ***
 
