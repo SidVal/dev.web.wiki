@@ -1,6 +1,7 @@
 * 25/04/18 - Sigo lectura y resumen en Dev.Web:Capitulo1
+  - Lectura del estándar (el último, versión HTML 5.2): [Introducción al HTML](https://www.w3.org/TR/html53/introduction.html#a-quick-introduction-to-html)
 
-* [Última lectura web](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Pseudo-classes_and_pseudo-elements)
+* [Última lectura web](https://www.w3.org/TR/html53/introduction.html#a-quick-introduction-to-html)
 
 ***
 
