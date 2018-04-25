@@ -1,9 +1,12 @@
-* 24/04/18 - Buscando info sobre [cómo mejorar los DOCS](https://github.com/SidVal/dev.web/issues/1), llegué a algunas [apps en JS](https://github.com/SidVal/dev.web/issues/4) que sería bueno considerar; y de tanta lectura no recuerdo cómo terminé leyendo sobre [CSS:Shapes](https://www.html5rocks.com/en/tutorials/shapes/getting-started/)
-  - Lectura de [CSS:Pseudo-Elements](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Pseudo-classes_and_pseudo-elements)
+* 25/04/18 - Sigo lectura y resumen en Dev.Web:Capitulo1
 
 * [Última lectura web](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Pseudo-classes_and_pseudo-elements)
 
 ***
+
+* 24/04/18 - Buscando info sobre [cómo mejorar los DOCS](https://github.com/SidVal/dev.web/issues/1), llegué a algunas [apps en JS](https://github.com/SidVal/dev.web/issues/4) que sería bueno considerar; y de tanta lectura no recuerdo cómo terminé leyendo sobre [CSS:Shapes](https://www.html5rocks.com/en/tutorials/shapes/getting-started/)
+  - Lectura de [CSS:Pseudo-Elements](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Pseudo-classes_and_pseudo-elements)
+  - Arranco a estudiar la documentación del capitulo 1 (en PDF) que brinda la UTN, y el resumen lo publico en [Dev.Web:Capitulo1](https://sidval.github.io/dev.web/#/capitulo1)
 
 * 23/04/18 - Arrancamos con algunos [issues](https://github.com/SidVal/dev.web/issues) 😆 para organizar mejor todo ésto. 
   - Agrego Wiki:Lecturas sobre CSS (en inglés)
