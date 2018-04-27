@@ -1,9 +1,11 @@
-* 25/04/18 - Sigo lectura y resumen en Dev.Web:Capitulo1
-  - Lectura del estándar (el último, versión HTML 5.2): [Introducción al HTML](https://www.w3.org/TR/html53/introduction.html#a-quick-introduction-to-html)
+* 27/04/18 - Sigo lectura del sitio [w3.org](https://www.w3.org), sin embargo llego a la conclusión de que es muy avanzado el texto que ahí aparece... no es super didactico el sitio web. Así que lo último que leí es sobre [Writing secure applications with HTML](https://www.w3.org/TR/html53/introduction.html#writing-secure-applications-with-html).
 
-* [Última lectura web](https://www.w3.org/TR/html53/introduction.html#a-quick-introduction-to-html)
+* [Última lectura web](https://www.w3.org/TR/html53/infrastructure.html#infrastructure-terminology)
 
 ***
+
+* 25/04/18 - Sigo lectura y resumen en Dev.Web:Capitulo1
+  - Lectura del estándar (el último, versión HTML 5.2): [Introducción al HTML](https://www.w3.org/TR/html53/introduction.html#a-quick-introduction-to-html)
 
 * 24/04/18 - Buscando info sobre [cómo mejorar los DOCS](https://github.com/SidVal/dev.web/issues/1), llegué a algunas [apps en JS](https://github.com/SidVal/dev.web/issues/4) que sería bueno considerar; y de tanta lectura no recuerdo cómo terminé leyendo sobre [CSS:Shapes](https://www.html5rocks.com/en/tutorials/shapes/getting-started/)
   - Lectura de [CSS:Pseudo-Elements](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Pseudo-classes_and_pseudo-elements)
