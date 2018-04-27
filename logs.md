@@ -3,7 +3,7 @@
   - Surge la necesidad de aprender RegEx, en [Substring value attribute selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Attribute_selectors), se usarían para CSS.
   - [Regular expression](https://developer.mozilla.org/en-US/docs/Glossary/regular_expression)
 
-* [Última lectura web](https://www.w3.org/TR/html53/infrastructure.html#infrastructure-terminology)
+* [Última lectura web](https://developer.mozilla.org/en-US/docs/Glossary/regular_expression)
 
 ***
 
