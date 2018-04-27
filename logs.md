@@ -1,5 +1,8 @@
 * 27/04/18 - Sigo lectura del sitio [w3.org](https://www.w3.org), sin embargo llego a la conclusión de que es muy avanzado el texto que ahí aparece... no es super didactico el sitio web. Así que lo último que leí es sobre [Writing secure applications with HTML](https://www.w3.org/TR/html53/introduction.html#writing-secure-applications-with-html).
 
+  - Surge la necesidad de aprender RegEx, en [Substring value attribute selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Attribute_selectors), se usarían para CSS.
+  - [Regular expression](https://developer.mozilla.org/en-US/docs/Glossary/regular_expression)
+
 * [Última lectura web](https://www.w3.org/TR/html53/infrastructure.html#infrastructure-terminology)
 
 ***
