@@ -69,6 +69,7 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 * [Política de seguridad de contenido](https://developers.google.com/web/fundamentals/security/csp/)
 * [Accesibilidad Web](https://developer.mozilla.org/es/docs/Web/Accesibilidad)
 * [WAI](https://www.w3c.es/Traducciones/es/WAI/intro/accessibility): estrategias, pautas, recursos para hacer la Web accesible a personas con discapacidad
+* [Redux](https://es.redux.js.org/)
 
 ***
 ***
