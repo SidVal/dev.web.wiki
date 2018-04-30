@@ -96,6 +96,7 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 - [Style Guide](https://google.github.io/styleguide/javascriptguide.xml) by Google
 - [How to start with JavaScript Programming](http://jugoncalv.es/blog/javascript/how-to-start-with-javascript)
 - https://devdocs.io/javascript/
+- http://jargon.js.org/
 
 ***
 
