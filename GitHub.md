@@ -29,3 +29,4 @@ Se destacará en lista aparte el contenido en español.
 ## front-end
 
 * https://github.com/grab/front-end-guide
+* https://github.com/markerikson/react-redux-links
