@@ -7,6 +7,12 @@ Se destacará en lista aparte el contenido en español.
 
 ***
 
+## css
+
+* https://github.com/Chalarangelo/mini.css
+* https://github.com/Chalarangelo/mocka
+* https://github.com/atomiks/30-seconds-of-css
+
 ## bootstrap
 
 * https://github.com/twbs/bootstrap
@@ -14,7 +20,12 @@ Se destacará en lista aparte el contenido en español.
 ## javascript
 
 * https://github.com/iliakan/javascript-tutorial-en
+* https://github.com/Chalarangelo/30-seconds-of-code
 
 ## typescript
 
 * [DefinitelyTyped](https://github.com/DefinitelyTyped)
+
+## front-end
+
+* https://github.com/grab/front-end-guide
