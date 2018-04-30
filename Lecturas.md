@@ -97,6 +97,7 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 - [How to start with JavaScript Programming](http://jugoncalv.es/blog/javascript/how-to-start-with-javascript)
 - https://devdocs.io/javascript/
 - http://jargon.js.org/
+- [Universal JavaScript](https://cdb.reacttraining.com/universal-javascript-4761051b7ae9)
 
 ***
 
