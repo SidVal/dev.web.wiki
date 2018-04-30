@@ -168,6 +168,7 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 - [Glossary](https://developers.google.com/web/fundamentals/glossary)
 - [Setup Jekyll Github CloudFlare SSL](https://hackernoon.com/how-to-setup-your-jekyll-website-with-free-web-hosting-ssl-and-a-custom-domain-4056ff862ca1)
 - https://devdocs.io/ 
+- https://redux.js.org/basics
 
 #### SEO
 
