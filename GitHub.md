@@ -12,6 +12,7 @@ Se destacará en lista aparte el contenido en español.
 * https://github.com/Chalarangelo/mini.css
 * https://github.com/Chalarangelo/mocka
 * https://github.com/atomiks/30-seconds-of-css
+* https://github.com/linkedin/css-blocks
 
 ## bootstrap
 
@@ -24,6 +25,8 @@ Se destacará en lista aparte el contenido en español.
 * A JavaScript library that introduces a custom element, [img-2](https://github.com/RevillWeb/img-2). The new element adds a number of optimizations that do not come with the standard img element, improving how the image is loaded for the users. With the custom element, the image will be pre-cached, it also lazy load the images and serve will from the cache only as the images enter the user’s viewport. 
 * Light-weight, no-dependency, vanilla JavaScript engine to [drive user's focus](http://kamranahmed.info/driver) across the page.
 * PicoJS: A JavaScript library that enables [face detection](https://github.com/tehnokv/picojs). It works with a still photo or from the integrated camera. It’s really fascinating how the web technology evolves over the last few years.
+* https://github.com/xx45/dayjs
+* https://github.com/prettier/prettier
 
 ## typescript
 
