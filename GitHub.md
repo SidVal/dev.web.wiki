@@ -21,6 +21,7 @@ Se destacará en lista aparte el contenido en español.
 
 * https://github.com/iliakan/javascript-tutorial-en
 * https://github.com/Chalarangelo/30-seconds-of-code
+* A JavaScript library that introduces a custom element, [img-2](https://github.com/RevillWeb/img-2). The new element adds a number of optimizations that do not come with the standard img element, improving how the image is loaded for the users. With the custom element, the image will be pre-cached, it also lazy load the images and serve will from the cache only as the images enter the user’s viewport. 
 
 ## typescript
 
