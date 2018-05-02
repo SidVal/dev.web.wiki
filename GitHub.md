@@ -7,6 +7,14 @@ Se destacará en lista aparte el contenido en español.
 
 ***
 
+### Trending
+
+* HTML: [Monthly](https://github.com/trending/html?since=monthly) | [Daily](https://github.com/trending/html?since=daily)
+* CSS: [Monthly](https://github.com/trending/css?since=monthly) | [Daily](https://github.com/trending/css?since=daily)
+* JS: [Monthly](https://github.com/trending/javascript?since=monthly) | [Daily](https://github.com/trending/javascript?since=daily)
+
+***
+
 ## css
 
 * https://github.com/Chalarangelo/mini.css
