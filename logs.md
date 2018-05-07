@@ -1,4 +1,6 @@
-* 07/05/18 - Aprendiendo **Regex** con [regexone.com](https://regexone.com). Muy buen sitio (en ingles) con ejercicios prácticos.
+* 07/05/18 - Aprendiendo **Regex** con [RegexOne](https://regexone.com). Muy buen sitio (en ingles) con ejercicios prácticos.
+  - Otras lecturas: [regexper](https://regexper.com/documentation.html) y [WikiPedia:Regular_expression](https://en.wikipedia.org/wiki/Regular_expression)
+  - 
 
 * [Última lectura web](https://developer.mozilla.org/en-US/docs/Glossary/regular_expression)
 
