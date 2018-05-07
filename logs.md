@@ -1,6 +1,17 @@
 * 07/05/18 - Aprendiendo **Regex** con [RegexOne](https://regexone.com). Muy buen sitio (en ingles) con ejercicios prácticos.
   - Otras lecturas: [regexper](https://regexper.com/documentation.html) y [WikiPedia:Regular_expression](https://en.wikipedia.org/wiki/Regular_expression)
-  - 
+  - https://regexone.com/references/javascript
+  - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions
+  - Código de ejemplo:
+```javascript
+var re = /(\w+)\s(\w+)/;
+var str = 'John Smith';
+var newstr = str.replace(re, '$2, $1');
+console.log(newstr);
+
+// "Smith, John"
+```
+  - Edito Capitulo1, se amplía la parte después de la página 28 con contenido tomado del PDF de clase y referencias webs.
 
 * [Última lectura web](https://developer.mozilla.org/en-US/docs/Glossary/regular_expression)
 
