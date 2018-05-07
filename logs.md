@@ -4,7 +4,7 @@
   - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions
   - Edito _Capitulo1_, se amplía la parte después de la página 28 con contenido tomado del PDF de clase y referencias webs.
 
-* [Última lectura web](https://developer.mozilla.org/en-US/docs/Glossary/regular_expression)
+* [Última lectura web](#) : página 36 del PDF
 
 ***
 
