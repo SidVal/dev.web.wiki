@@ -1,10 +1,12 @@
-* 30/04/18 - Encuentro más contenido de js, y css en GitHub, dignos de tener en cuenta, así que edito Wiki:GitHub; y Wiki:Lectuas
-  - Leo la [Revolución de la web](http://blog.isquaredsoftware.com/presentations/2016-10-revolution-of-web-dev) (en ingles), contenido muy interesante y expuesto de forma resumida, como si fuesen filminas, queda muy bueno así expuesto, fácil de entender lo que dice. Muy buenos conceptos, y palabras claves las que se mencionan en las últimas filminas. 
-
+* 07/05/18 - Aprendiendo **Regex** con [regexone.com](https://regexone.com). Muy buen sitio (en ingles) con ejercicios prácticos.
 
 * [Última lectura web](https://developer.mozilla.org/en-US/docs/Glossary/regular_expression)
 
 ***
+
+* 30/04/18 - Encuentro más contenido de js, y css en GitHub, dignos de tener en cuenta, así que edito Wiki:GitHub; y Wiki:Lectuas
+  - Leo la [Revolución de la web](http://blog.isquaredsoftware.com/presentations/2016-10-revolution-of-web-dev) (en ingles), contenido muy interesante y expuesto de forma resumida, como si fuesen filminas, queda muy bueno así expuesto, fácil de entender lo que dice. Muy buenos conceptos, y palabras claves las que se mencionan en las últimas filminas. 
+
 
 * 27/04/18 - Sigo lectura del sitio [w3.org](https://www.w3.org), sin embargo llego a la conclusión de que es muy avanzado el texto que ahí aparece... no es super didactico el sitio web. Así que lo último que leí es sobre [Writing secure applications with HTML](https://www.w3.org/TR/html53/introduction.html#writing-secure-applications-with-html).
   - Surge la necesidad de aprender RegEx, en [Substring value attribute selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Attribute_selectors), se usarían para CSS.
