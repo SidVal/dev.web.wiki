@@ -34,7 +34,7 @@ Tener en cuenta [**atajos del teclado**](https://code.visualstudio.com/shortcuts
 * [CSS Peek](https://marketplace.visualstudio.com/items?itemName=pranaygp.vscode-css-peek)
 * AutoTag Rename
 * Color Info
-* 
+* Beautify que cuando guarda se autoformatea el código para que quede más presentable.
 
 ### Linters
 
