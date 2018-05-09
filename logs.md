@@ -4,7 +4,7 @@
   - Actualicé `capitulo1.md`.
 
 
-* [Última lectura web](#) : página 36 del PDF
+* [Última lectura web](#) : página 43 del PDF
 
 ***
 
