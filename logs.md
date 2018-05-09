@@ -1,8 +1,10 @@
-08/05/18 - Clase 2; creación de carpeta "www" y su contenido donde se subirán códigos de práctica, y lo que se vaya viendo en clase. Se actualiza documento del capitulo1. 
+* 09/05/18 - Cree: https://jsfiddle.net/user/Waldo/fiddles/ para testing general y practicar.
 
 * [Última lectura web](#) : página 36 del PDF
 
 ***
+
+* 08/05/18 - Clase 2; creación de carpeta "www" y su contenido donde se subirán códigos de práctica, y lo que se vaya viendo en clase. [**Tener en cuenta que esta carpeta no tiene versión web, sería solo para alojar código y ejemplos.**]
 
 * 07/05/18 - Aprendiendo **Regex** con [RegexOne](https://regexone.com). Muy buen sitio (en ingles) con ejercicios prácticos.
   - Otras lecturas: [regexper](https://regexper.com/documentation.html) y [WikiPedia:Regular_expression](https://en.wikipedia.org/wiki/Regular_expression)
