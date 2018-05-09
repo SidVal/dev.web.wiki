@@ -1,12 +1,14 @@
+08/05/18 - Clase 2; creación de carpeta "www" y su contenido donde se subirán códigos de práctica, y lo que se vaya viendo en clase. Se actualiza documento del capitulo1. 
+
+* [Última lectura web](#) : página 36 del PDF
+
+***
+
 * 07/05/18 - Aprendiendo **Regex** con [RegexOne](https://regexone.com). Muy buen sitio (en ingles) con ejercicios prácticos.
   - Otras lecturas: [regexper](https://regexper.com/documentation.html) y [WikiPedia:Regular_expression](https://en.wikipedia.org/wiki/Regular_expression)
   - https://regexone.com/references/javascript
   - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions
   - Edito _Capitulo1_, se amplía la parte después de la página 28 con contenido tomado del PDF de clase y referencias webs.
-
-* [Última lectura web](#) : página 36 del PDF
-
-***
 
 * 30/04/18 - Encuentro más contenido de js, y css en GitHub, dignos de tener en cuenta, así que edito Wiki:GitHub; y Wiki:Lectuas
   - Leo la [Revolución de la web](http://blog.isquaredsoftware.com/presentations/2016-10-revolution-of-web-dev) (en ingles), contenido muy interesante y expuesto de forma resumida, como si fuesen filminas, queda muy bueno así expuesto, fácil de entender lo que dice. Muy buenos conceptos, y palabras claves las que se mencionan en las últimas filminas. 
