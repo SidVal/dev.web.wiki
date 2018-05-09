@@ -1,4 +1,8 @@
-* 09/05/18 - Cree: https://jsfiddle.net/user/Waldo/fiddles/ para testing general y practicar.
+* 09/05/18 - Actualicé Wiki:Herramientas _Editores en linea_ para testing general y practicar.
+  - Creé `/clases/` y `clases1.md` y `clases2.md`.
+  - Creé `capitulo2.md` con su contenido.
+  - Actualicé `capitulo1.md`.
+
 
 * [Última lectura web](#) : página 36 del PDF
 
