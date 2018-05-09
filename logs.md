@@ -4,7 +4,7 @@
   - Actualicé `capitulo1.md`.
 
 
-* [Última lectura web](#) : página 43 del PDF
+* [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 45 del PDF
 
 ***
 
