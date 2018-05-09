@@ -1,8 +1,9 @@
-## En español
+### Editores en linea
 
-_...aún no he encontrado herramientas en español..._
+* https://jsfiddle.net/ _(U: [Waldo](https://jsfiddle.net/user/Waldo/fiddles/))_
+* https://thimble.mozilla.org/ _(U: [walddo](https://thimble.mozilla.org/es/user/walddo/1685329/))_ - Está en español
 
-## En inglés
+### Validadores
 
 * [JSHint.com](http://jshint.com/) 
 This is JSHint, a tool that helps to detect errors and potential problems in your JavaScript code.
