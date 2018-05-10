@@ -1,12 +1,14 @@
-* 09/05/18 - Actualicé Wiki:Herramientas _Editores en linea_ para testing general y practicar.
-  - Creé `/clases/` y `clases1.md` y `clases2.md`.
-  - Creé `capitulo2.md` con su contenido.
-  - Actualicé `capitulo1.md`.
-
+10/05/08 - Se modificó _docsify_ para presentar mejor la información y se dieron distintos retoques, como paginación y estilos. [Ver commits de hoy](https://github.com/search?utf8=%E2%9C%93&q=author-date%3A2018-05-10+user%3ASidVal+repo%3ASidVal%2Fdev.web&type=Commits).
 
 * [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 45 del PDF
 
 ***
+
+* 09/05/18 - Actualicé Wiki:Herramientas _Editores en linea_ para testing general y practicar.
+  - Creé `/clases/` y `clases1.md` y `clases2.md`.
+  - Creé `capitulo2.md` con su contenido.
+  - Actualicé `capitulo1.md`.
+  - Se hizo fork de _docsify_ para crear el [**estilo "green"**](https://github.com/SidVal/docsify/tree/green) y mantener [docsify actualizado](https://github.com/SidVal/docsify/wiki).
 
 * 08/05/18 - Clase 2; creación de carpeta "www" y su contenido donde se subirán códigos de práctica, y lo que se vaya viendo en clase. [**Tener en cuenta que esta carpeta no tiene versión web, sería solo para alojar código y ejemplos.**]
 
