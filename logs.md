@@ -1,8 +1,11 @@
-10/05/08 - Se modificó _docsify_ para presentar mejor la información y se dieron distintos retoques, como paginación y estilos. [Ver commits de hoy](https://github.com/search?utf8=%E2%9C%93&q=author-date%3A2018-05-10+user%3ASidVal+repo%3ASidVal%2Fdev.web&type=Commits).
+* 11/05/18 - Modifiqué la estructura de la [documentación Dev.Web](https://sidval.github.io/dev.web/#/) 
 
 * [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 45 del PDF
 
 ***
+
+* 10/05/18 - Se modificó _docsify_ para presentar mejor la información y se dieron distintos retoques, como paginación y estilos. [Ver commits de hoy](https://github.com/search?utf8=%E2%9C%93&q=author-date%3A2018-05-10+user%3ASidVal+repo%3ASidVal%2Fdev.web&type=Commits).
+
 
 * 09/05/18 - Actualicé Wiki:Herramientas _Editores en linea_ para testing general y practicar.
   - Creé `/clases/` y `clases1.md` y `clases2.md`.
