@@ -1,8 +1,10 @@
-* 11/05/18 - Modifiqué la estructura de la [documentación Dev.Web](https://sidval.github.io/dev.web/#/) 
+13/05/18 - Estudié más el PDF para los estilos, llegué a la página 50, y he ido editando el capítulo 2 (unidad 2) de la documentación publicada.
 
-* [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 45 del PDF
+* [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 50 del PDF
 
 ***
+
+* 11/05/18 - Modifiqué la estructura de la [documentación Dev.Web](https://sidval.github.io/dev.web/#/) 
 
 * 10/05/18 - Se modificó _docsify_ para presentar mejor la información y se dieron distintos retoques, como paginación y estilos. [Ver commits de hoy](https://github.com/search?utf8=%E2%9C%93&q=author-date%3A2018-05-10+user%3ASidVal+repo%3ASidVal%2Fdev.web&type=Commits).
 
