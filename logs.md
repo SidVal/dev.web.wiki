@@ -1,8 +1,12 @@
-13/05/18 - Estudié más el PDF para los estilos, llegué a la página 50, y he ido editando el capítulo 2 (unidad 2) de la documentación publicada.
+* 15/05/18 - Se creó issue para [re-organizar todo el root de documentación](https://github.com/SidVal/dev.web/issues/7)
 
 * [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 50 del PDF
 
 ***
+
+* 14/05/18 - Se avanzó más con contenido de la unidad 2 (y el PDF del curso).
+
+* 13/05/18 - Estudié más el PDF para los estilos, llegué a la página 50, y he ido editando el capítulo 2 (unidad 2) de la documentación publicada.
 
 * 11/05/18 - Modifiqué la estructura de la [documentación Dev.Web](https://sidval.github.io/dev.web/#/) 
 
