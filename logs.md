@@ -1,8 +1,11 @@
-* 15/05/18 - Se creó issue para [re-organizar todo el root de documentación](https://github.com/SidVal/dev.web/issues/7)
+* 16/05/18 - 
 
 * [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 50 del PDF
 
 ***
+
+* 15/05/18 - Se creó issue para [re-organizar todo el root de documentación](https://github.com/SidVal/dev.web/issues/7)
+  + Clase 3
 
 * 14/05/18 - Se avanzó más con contenido de la unidad 2 (y el PDF del curso).
 
