@@ -1,8 +1,10 @@
-* 16/05/18 - 
+* 17/05/18 - Se siguen actualizando cosas de la [re-organización](https://github.com/SidVal/dev.web/issues/7). Se avanza muy poco con la lectura de la Unidad 2 y la mejora en ésta parte de la documentación: [Referencia con pseudo clases](https://sidval.github.io/dev.web/#/u/unidad2?id=referencia-con-pseudo-clases).
 
 * [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 50 del PDF
 
 ***
+
+* 16/05/18 - Se inicia [re-organización](https://github.com/SidVal/dev.web/issues/7) a través de GitHub de escritorio.
 
 * 15/05/18 - Se creó issue para [re-organizar todo el root de documentación](https://github.com/SidVal/dev.web/issues/7)
   + Clase 3
