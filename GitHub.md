@@ -45,3 +45,13 @@ Se destacará en lista aparte el contenido en español.
 
 * https://github.com/grab/front-end-guide
 * https://github.com/markerikson/react-redux-links
+
+***
+
+## En español
+
+* https://github.com/sergiodxa/redux-in-spanish (**REDUX**)
+* https://github.com/ianaya89/workshop-vuejs (**VUE.js**)
+* https://github.com/la9una/web/tree/master/docs (varios)
+
+### [Buscar GitHubs en español](https://github.com/topics/spanish)
