@@ -1,8 +1,12 @@
-* 17/05/18 - Se siguen actualizando cosas de la [re-organización](https://github.com/SidVal/dev.web/issues/7). Se avanza muy poco con la lectura de la Unidad 2 y la mejora en ésta parte de la documentación: [Referencia con pseudo clases](https://sidval.github.io/dev.web/#/u/unidad2?id=referencia-con-pseudo-clases).
+* 18/05/18 - Creación de Releases, realmente probando, porque sigo sin entender cómo funciona.
+  - Cambié de nombre al repositorio del "dev.web" para adoptarle un dominio de `js.org`.
+  - Sigo actualizando el [issue #1](https://github.com/SidVal/dev.web/issues/1) que es para **mejorar Docs**.
 
 * [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 50 del PDF
 
 ***
+
+* 17/05/18 - Se siguen actualizando cosas de la [re-organización](https://github.com/SidVal/dev.web/issues/7). Se avanza muy poco con la lectura de la Unidad 2 y la mejora en ésta parte de la documentación: [Referencia con pseudo clases](https://sidval.github.io/dev.web/#/u/unidad2?id=referencia-con-pseudo-clases).
 
 * 16/05/18 - Se inicia [re-organización](https://github.com/SidVal/dev.web/issues/7) a través de GitHub de escritorio.
 
