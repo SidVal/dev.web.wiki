@@ -2,6 +2,7 @@
 
 ## Tips a probar
 
+* Activar y desactivar Wrap para el texto <kbd>ALT</kbd> + <kbd>Z</kbd>
 * Sugerencias o atajos: <kbd>Ctrl</kbd>+<kbd>Espacio</kbd> | Leer [cómo crear tus propios atajos](https://code.visualstudio.com/docs/editor/userdefinedsnippets).
 * Buscar referencias, primero doble clic a una palabra, luego <kbd>F4</kbd> para buscar y <kbd>Shift</kbd>+<kbd>F4</kbd> para ir saltando entre las referencias.
 * Cambiar entre vistas: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd>
