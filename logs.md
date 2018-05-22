@@ -1,8 +1,12 @@
-* 19/05/18 - Js.Org rechazó el nombre, por ser genérico, así que volví a dejar dev.web como estaba.
+* 22/05/18 - Subieron PDF2 del curso., así que habría que analizar de qué se trata.
+  * Parte de nuevos selectores (unidad 2) es de la página 54 del PDF1.
+  * 
 
 * [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 50 del PDF
 
 ***
+* 19/05/18 - Js.Org rechazó el nombre, por ser genérico, así que volví a dejar dev.web como estaba.
+
 * 18/05/18 - Creación de Releases, realmente probando, porque sigo sin entender cómo funciona.
   - Cambié de nombre al repositorio del "dev.web" para adoptarle un dominio de `js.org`.
   - Sigo actualizando el [issue #1](https://github.com/SidVal/dev.web/issues/1) que es para **mejorar Docs**.
