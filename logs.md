@@ -1,6 +1,7 @@
 * 22/05/18 - Subieron PDF2 del curso., así que habría que analizar de qué se trata.
   * Parte de nuevos selectores (unidad 2) es de la página 54 del PDF1.
   * Se terminó el PDF1, se edita unidad 2.
+  * Ver: https://openode.io/pricing (hosting)
 
 * [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 50 del PDF
 
