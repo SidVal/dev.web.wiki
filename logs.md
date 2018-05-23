@@ -1,12 +1,17 @@
+* 23/05/18 - Bootstrap lectura desde el sitio https://getbootstrap.com
+  * https://material.io/
+
+* [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 50 del PDF
+
+***
+
 * 22/05/18 - Subieron PDF2 del curso., así que habría que analizar de qué se trata.
   * Parte de nuevos selectores (unidad 2) es de la página 54 del PDF1.
   * Se terminó el PDF1, se edita unidad 2.
   * Ver: https://openode.io/pricing (hosting)
   * PDF2: hasta la página 7, es índice. No hay contenido. Arrancar en la página 8 directamente.
+  * Clase 4
 
-* [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 50 del PDF
-
-***
 * 19/05/18 - Js.Org rechazó el nombre, por ser genérico, así que volví a dejar dev.web como estaba.
 
 * 18/05/18 - Creación de Releases, realmente probando, porque sigo sin entender cómo funciona.
