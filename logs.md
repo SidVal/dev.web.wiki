@@ -1,9 +1,13 @@
-* 23/05/18 - Bootstrap lectura desde el sitio https://getbootstrap.com
-  * https://material.io/
+* 28/05/18 - Contenido en unidad3.md. 
+  - Página 27 del PDF2.
+  - Nuevos issues para unidad2.md
 
-* [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 50 del PDF
+* [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 27 del PDF2
 
 ***
+
+* 23/05/18 - Bootstrap lectura desde el sitio https://getbootstrap.com
+  * https://material.io/
 
 * 22/05/18 - Subieron PDF2 del curso., así que habría que analizar de qué se trata.
   * Parte de nuevos selectores (unidad 2) es de la página 54 del PDF1.
