@@ -1,10 +1,14 @@
-* 28/05/18 - Contenido en unidad3.md. 
-  - Página 27 del PDF2.
-  - Nuevos issues para unidad2.md
+* 29/05/18 - Avance [issue#10](https://github.com/SidVal/dev.web/issues/10)
+  - Clase 5: se crean archivos relacionados a ésta clase
+  - 
 
 * [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 27 del PDF2
 
 ***
+
+* 28/05/18 - Contenido en unidad3.md. 
+  - Página 27 del PDF2.
+  - Nuevos issues para unidad2.md
 
 * 23/05/18 - Bootstrap lectura desde el sitio https://getbootstrap.com
   * https://material.io/
