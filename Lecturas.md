@@ -4,6 +4,7 @@ Si hay tiempo, es bueno darle una lectura a estas páginas
 
 * [Fundamentos de JavaScript](https://developer.mozilla.org/es/docs/Learn/Getting_started_with_the_web/JavaScript_basics)
 * [Guía de JavaScript](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide)
+* [Lenguaje JavaScript](https://lenguajejs.com/)
 * [Manual JavaScript](https://desarrolloweb.com/javascript/)
 * [Referencia de ECMAScript 5.1](https://www.todojs.com/ref/javascript/)
 * <details><summary>The Right Way (los conceptos más importantes)</summary>
