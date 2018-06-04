@@ -145,6 +145,7 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 ## HTML
 
 * [Learning HTML: Guides and tutorials](https://developer.mozilla.org/en-US/docs/Learn/HTML)
+* [Using the HTML Texatarea Element](https://love2dev.com/blog/html-textarea/)
 
 ***
 
