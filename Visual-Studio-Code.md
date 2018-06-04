@@ -14,6 +14,7 @@ Tener en cuenta [**atajos del teclado**](https://code.visualstudio.com/shortcuts
 
 ## Lecturas varias
 
+* [Rodear fragmento de código con etiquetas HTML](https://www.jasoft.org/Blog/post/truco-rodear-un-fragmento-de-codigo-con-etiquetas-html-en-visual-studio-code.aspx) - (**_En Español_**)
 * [User and Workspace Settings](https://code.visualstudio.com/docs/getstarted/settings)
 * [Visual Studio Code Tips and Tricks](https://code.visualstudio.com/docs/getstarted/tips-and-tricks)
 * [JavaScript in VS Code](https://code.visualstudio.com/docs/languages/javascript)
