@@ -65,6 +65,7 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 
 * [Introducción a CSS](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS)
 * [Css a fondo](https://desarrolloweb.com/css/)
+* [Cómo centrar y distribuir elementos HTML con el módulo flexbox de CSS](https://www.campusmvp.es/recursos/post/como-centrar-y-distribuir-elementos-html-con-el-modulo-flexbox-de-css.aspx)
 
 ### SASS
 
@@ -82,6 +83,7 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 * [Accesibilidad Web](https://developer.mozilla.org/es/docs/Web/Accesibilidad)
 * [WAI](https://www.w3c.es/Traducciones/es/WAI/intro/accessibility): estrategias, pautas, recursos para hacer la Web accesible a personas con discapacidad
 * [Redux](https://es.redux.js.org/)
+* [Acceso visual a tareas de npm desde Visual Studio Code](https://www.jasoft.org/Blog/post/acceso-visual-a-tareas-de-npm-desde-visual-studio-code.aspx)
 
 ***
 ***
@@ -128,6 +130,7 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 ## Angular
 
 - [Creating Beautiful Apps with Angular Material](https://auth0.com/blog/creating-beautiful-apps-with-angular-material/)
+- [What's New in Angular 6](https://www.telerik.com/blogs/whats-new-in-angular-6)
 
 ***
 
@@ -153,6 +156,7 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 
 * [Learning HTML: Guides and tutorials](https://developer.mozilla.org/en-US/docs/Learn/HTML)
 * [Using the HTML Texatarea Element](https://love2dev.com/blog/html-textarea/)
+* [Responsive tables, revisited](http://lea.verou.me/2018/05/responsive-tables-revisited/)
 
 ***
 
@@ -161,6 +165,10 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 * [Learn to style HTML using CSS](https://developer.mozilla.org/en-US/docs/Learn/CSS)
 * [Selectors](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_started/Selectors)
 * [Getting Started with CSS Shapes](https://www.html5rocks.com/en/tutorials/shapes/getting-started/)
+* [Page Transitions for Everyone](https://css-tricks.com/page-transitions-for-everyone/)
+* [The CSS Grid Layout vs CSS Frameworks Debate](https://www.sitepoint.com/css-grid-layout-vs-css-frameworks-debate/)
+* [New CSS Features That Are Changing Web Design](https://www.smashingmagazine.com/2018/05/future-of-web-design/)
+* [Where Lines Break is Complicated. Here’s all the Related CSS and HTML](https://css-tricks.com/where-lines-break-is-complicated-heres-all-the-related-css-and-html/)
 
 ### SASS
 
@@ -171,6 +179,14 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 * Responsive >> [Progressive web apps](https://developer.mozilla.org/en-US/Apps/Progressive)
 
   Progressive web apps (PWAs) take traditional web sites/applications — with all of the advantages the web brings — and add a number of features that give them many of the user experience advantages of native apps. This set of docs tells you all you need to know.
+
+***
+
+## Bootstrap
+
+- [Learn Bootstrap](https://www.sitepoint.com/learn/bootstrap/)
+- [Bootstrap Grid: Mastering the Most Useful Flexbox Properties](https://www.sitepoint.com/bootstrap-grid-mastering-flexbox/)
+- [A Beginner’s Guide to the Latest Bootstrap Utility Classes](https://www.sitepoint.com/bootstrap-utility-classes/)
 
 ***
 
