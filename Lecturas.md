@@ -35,6 +35,12 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 
 ***
 
+## Angular
+
+* [Angular 6: un repaso a las novedades](https://www.campusmvp.es/recursos/post/angular-6-un-repaso-a-las-novedades.aspx)
+
+***
+
 ## Express
 
 >[Express](http://expressjs.com/) es un framework web veloz, no dogmático, flexible y minimalista para Node.js (Node es un entorno sin explorador web para ejecutar JavaScript). Proporciona un conjunto de características robusto para aplicaciones web y móviles y entrega valiosos métodos de utilidades HTTP y middleware.
@@ -101,6 +107,7 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 - http://jargon.js.org/
 - [Universal JavaScript](https://cdb.reacttraining.com/universal-javascript-4761051b7ae9)
 - [Best of JS](https://bestof.js.org/)
+- [A Beginner's Guide to Regular Expressions in JavaScript](https://code.tutsplus.com/tutorials/a-beginners-guide-to-regular-expressions-in-javascript--cms-31130)
 
 ***
 
@@ -191,3 +198,4 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 
 - [JavaScript Framework SEO](https://builtvisible.com/javascript-framework-seo/)
 - [MicroData, JSON-LD & Schema.org Rich Snippets](https://builtvisible.com/micro-data-schema-org-guide-generating-rich-snippets/)
+- [Should You Use Accelerated Mobile Pages ⚡ (AMP)? What is Wrong 💩 With AMP and What Can You Do To Improve 📈 Your Site](https://love2dev.com/blog/should-you-amp/)
