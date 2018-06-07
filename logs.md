@@ -1,8 +1,9 @@
-* 04/06/18 - Se actualizaron lecturas en Wiki:Lecturas
+* 07/06/18 - Sale con fritas más código css en [repo:www/codigos/css](https://github.com/SidVal/www/blob/master/codigos/css/readme.md)
 
 * [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 27 del PDF2
 
 ***
+* 04/06/18 - Se actualizaron lecturas en Wiki:Lecturas
 
 * 03/06/18 - Se editó y terminó de modificar el [blog2](https://sidval.github.io/www/testing/c5/blog2.html) para el TP1.
 
