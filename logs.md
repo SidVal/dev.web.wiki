@@ -1,8 +1,12 @@
-* 07/06/18 - Sale con fritas más código css en [repo:www/codigos/css](https://github.com/SidVal/www/blob/master/codigos/css/readme.md)
+* 11/06/18 - Repaso PDF2, voy muy atrasado en el resumen. Vamos viendo la página 20 del PDF2, cómo resetear columnas de la rejilla, y en clase, [la clase 6](https://sidval.github.io/dev.web/#/curso/clase6), vimos ya formularios que en el PDF2 es la página 46. 
 
 * [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 27 del PDF2
 
 ***
+* 09/06/18 - Revisé documentación de unidad 2 y unidad 3.
+
+* 07/06/18 - Sale con fritas más código css en [repo:www/codigos/css](https://github.com/SidVal/www/blob/master/codigos/css/readme.md)
+
 * 04/06/18 - Se actualizaron lecturas en Wiki:Lecturas
 
 * 03/06/18 - Se editó y terminó de modificar el [blog2](https://sidval.github.io/www/testing/c5/blog2.html) para el TP1.
