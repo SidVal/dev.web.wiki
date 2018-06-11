@@ -1,4 +1,5 @@
 * 11/06/18 - Repaso PDF2, voy muy atrasado en el resumen. Vamos viendo la página 20 del PDF2, cómo resetear columnas de la rejilla, y en clase, [la clase 6](https://sidval.github.io/dev.web/#/curso/clase6), vimos ya formularios que en el PDF2 es la página 46. 
+  - Agregué unidad 4 y unidad 5 porque avancé en lectura del PDF2. Es muy largo!
 
 * [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 27 del PDF2
 
