@@ -1,8 +1,14 @@
-* 12/06/18 - Clase 7, cierre de Bootstrap, y comenzamos con Javascript. Se crean archivos para la clase 7, y se actualiza documentación de unidad 4.
+* 13/06/18 - Lectura: [Form elements must have labels](https://dequeuniversity.com/rules/axe/2.2/label?application=lighthouse) y [Text elements must have sufficient color contrast against the background](https://dequeuniversity.com/rules/axe/2.2/color-contrast?application=lighthouse).
+  - [Zooming and scaling must not be disabled (2x)](https://dequeuniversity.com/rules/axe/2.2/meta-viewport?application=lighthouse)
+  - `[user-scalable="no"]` is used in the `<meta name="viewport">` element or the `[maximum-scale]` attribute is less than 5.
+  - Make your app's `short_name` fewer than 12 characters to ensure that it's not truncated on homescreens. [Más info](https://developers.google.com/web/tools/lighthouse/audits/manifest-short_name-is-not-truncated).
+  - 
 
 * [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 27 del PDF2
 
 ***
+
+* 12/06/18 - Clase 7, cierre de Bootstrap, y comenzamos con Javascript. Se crean archivos para la clase 7, y se actualiza documentación de unidad 4.
 
 * 11/06/18 - Repaso PDF2, voy muy atrasado en el resumen. Vamos viendo la página 20 del PDF2, cómo resetear columnas de la rejilla, y en clase, [la clase 6](https://sidval.github.io/dev.web/#/curso/clase6), vimos ya formularios que en el PDF2 es la página 46. 
   - Agregué unidad 4 y unidad 5 porque avancé en lectura del PDF2. Es muy largo!
