@@ -113,6 +113,7 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 - [JavaScript async/await: The Good Part, Pitfalls and How to Use](https://hackernoon.com/javascript-async-await-the-good-part-pitfalls-and-how-to-use-9b759ca21cda)
 - [Create JavaScript-Powered Data Charts With Billboard.js](https://www.hongkiat.com/blog/create-javascript-powered-data-charts-billboardjs/)
 - [JavaScript Alert ⚠ Boxes and Customized Alert Banners 🚩 [Tutorial]](https://love2dev.com/blog/custom-javascript-alert/)
+- [Level up your programming skills (JS)](http://exercism.io/languages/javascript/about)
 
 ***
 
@@ -230,4 +231,4 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 #### Otras ideas
 
 - [How to Build Self-Hosted (Private) Cloud For Free](https://www.hongkiat.com/blog/build-private-cloud-for-free-using-nextcloud/)
-- [Level up your programming skills (JS)](http://exercism.io/languages/javascript/about)
+- [Excercism: How it Works: For New Developers](http://exercism.io/how-it-works/newbie)
