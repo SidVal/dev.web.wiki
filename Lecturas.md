@@ -110,6 +110,9 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 - [Universal JavaScript](https://cdb.reacttraining.com/universal-javascript-4761051b7ae9)
 - [Best of JS](https://bestof.js.org/)
 - [A Beginner's Guide to Regular Expressions in JavaScript](https://code.tutsplus.com/tutorials/a-beginners-guide-to-regular-expressions-in-javascript--cms-31130)
+- [JavaScript async/await: The Good Part, Pitfalls and How to Use](https://hackernoon.com/javascript-async-await-the-good-part-pitfalls-and-how-to-use-9b759ca21cda)
+- [Create JavaScript-Powered Data Charts With Billboard.js](https://www.hongkiat.com/blog/create-javascript-powered-data-charts-billboardjs/)
+- [JavaScript Alert ⚠ Boxes and Customized Alert Banners 🚩 [Tutorial]](https://love2dev.com/blog/custom-javascript-alert/)
 
 ***
 
@@ -131,6 +134,7 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 
 - [Creating Beautiful Apps with Angular Material](https://auth0.com/blog/creating-beautiful-apps-with-angular-material/)
 - [What's New in Angular 6](https://www.telerik.com/blogs/whats-new-in-angular-6)
+- [Understanding ViewEncapsulation in Angular](https://www.infragistics.com/community/blogs/b/infragistics/posts/understanding-viewencapsulation-in-angular)
 
 ***
 
@@ -157,6 +161,7 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 * [Learning HTML: Guides and tutorials](https://developer.mozilla.org/en-US/docs/Learn/HTML)
 * [Using the HTML Texatarea Element](https://love2dev.com/blog/html-textarea/)
 * [Responsive tables, revisited](http://lea.verou.me/2018/05/responsive-tables-revisited/)
+* [HTML and CSS Space 🌌 to Create Layouts to Increase User 🙌 Engagement Using line-height, whitespace and margin ](https://love2dev.com/blog/html-space/)
 
 ***
 
@@ -169,6 +174,8 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 * [The CSS Grid Layout vs CSS Frameworks Debate](https://www.sitepoint.com/css-grid-layout-vs-css-frameworks-debate/)
 * [New CSS Features That Are Changing Web Design](https://www.smashingmagazine.com/2018/05/future-of-web-design/)
 * [Where Lines Break is Complicated. Here’s all the Related CSS and HTML](https://css-tricks.com/where-lines-break-is-complicated-heres-all-the-related-css-and-html/)
+* [In defense of Functional CSS](https://www.mikecr.it/ramblings/functional-css/)
+* [Layouts With CSS: Flexbox or Grid?](https://www.noupe.com/design/layouts-css-flexbox-grid.html)
 
 ### SASS
 
@@ -203,6 +210,9 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 
 - [Web Fundamentals](https://developers.google.com/web/fundamentals/)
 - [Introduction to Web Accessibility](https://webaim.org/intro/)
+- [atomic design](http://bradfrost.com/blog/post/atomic-web-design/)
+- [Atomic Design: How to Design a Modular Website](https://www.noupe.com/design/atomic-design-how-to-design-a-modular-website.html)
+- [Pattern Lab Documentation](http://patternlab.io/docs/index.html)
 - [What are browser developer tools?](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_are_browser_developer_tools)
 - [Using ARIA in html](https://www.w3.org/TR/aria-in-html/)
 - [Glossary](https://developers.google.com/web/fundamentals/glossary)
@@ -215,3 +225,8 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 - [JavaScript Framework SEO](https://builtvisible.com/javascript-framework-seo/)
 - [MicroData, JSON-LD & Schema.org Rich Snippets](https://builtvisible.com/micro-data-schema-org-guide-generating-rich-snippets/)
 - [Should You Use Accelerated Mobile Pages ⚡ (AMP)? What is Wrong 💩 With AMP and What Can You Do To Improve 📈 Your Site](https://love2dev.com/blog/should-you-amp/)
+- [Using Browser 👩‍💻 Hints: prefetch, preload and prerender to Improve Your Page Load Times](https://love2dev.com/blog/prefetch-preload-prerender/)
+
+#### Otras ideas
+
+- [How to Build Self-Hosted (Private) Cloud For Free](https://www.hongkiat.com/blog/build-private-cloud-for-free-using-nextcloud/)
