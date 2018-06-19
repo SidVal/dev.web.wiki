@@ -2,13 +2,15 @@
   - [Tu primera Progressive Web App](https://developers.google.com/web/fundamentals/codelabs/your-first-pwapp/?hl=es)
   - [¿Por qué tanto escándalo?](https://developers.google.com/web/fundamentals/primers/promises?hl=es#whats-all-the-fuss-about)
   - Creé nuevo [social](https://sidval.github.io/www/testing/betas/social.html) para CSAP; porque blogger no procesó bien al "_social-cs_" que creé ayer.
-
-* 18/06/18 - Clase 8: funciones de Javascript e introducción a jQuery.
-  - Creé [social-cs](https://sidval.github.io/www/testing/betas/social-cs.html) para CSAP.
+  - [Chrome DevTools](https://developers.google.com/web/tools/chrome-devtools/?hl=es): para aprender más sobre debugguing porque es necesario para entender cómo trabaja JavaScript y jQuery.
 
 * [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 27 del PDF2
 
 ***
+
+* 18/06/18 - Clase 8: funciones de Javascript e introducción a jQuery.
+  - Creé [social-cs](https://sidval.github.io/www/testing/betas/social-cs.html) para CSAP.
+
 * 13/06/18 - Lectura: [Form elements must have labels](https://dequeuniversity.com/rules/axe/2.2/label?application=lighthouse) y [Text elements must have sufficient color contrast against the background](https://dequeuniversity.com/rules/axe/2.2/color-contrast?application=lighthouse).
   - [Zooming and scaling must not be disabled (2x)](https://dequeuniversity.com/rules/axe/2.2/meta-viewport?application=lighthouse)
   - `[user-scalable="no"]` is used in the `<meta name="viewport">` element or the `[maximum-scale]` attribute is less than 5.
