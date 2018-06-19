@@ -3,6 +3,8 @@
   - [¿Por qué tanto escándalo?](https://developers.google.com/web/fundamentals/primers/promises?hl=es#whats-all-the-fuss-about)
   - Creé nuevo [social](https://sidval.github.io/www/testing/betas/social.html) para CSAP; porque blogger no procesó bien al "_social-cs_" que creé ayer.
   - [Chrome DevTools](https://developers.google.com/web/tools/chrome-devtools/?hl=es): para aprender más sobre debugguing porque es necesario para entender cómo trabaja JavaScript y jQuery.
+    - [Comenzar a depurar JavaScript en Chrome DevTools](https://developers.google.com/web/tools/chrome-devtools/javascript/?hl=es)
+    - [JavaScript Debugging Reference](https://developers.google.com/web/tools/chrome-devtools/javascript/reference?hl=es)
 
 * [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 27 del PDF2
 
