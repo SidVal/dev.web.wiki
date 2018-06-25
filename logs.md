@@ -1,3 +1,11 @@
+* 25/06/18 - Lecturas sobre jQuery: https://learn.jquery.com
+  - https://jquerymobile.com/
+  - https://jqueryui.com/
+
+* [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 27 del PDF2
+
+***
+
 * 19/08/18 - Lecturas relacionadas a "Progressive Web Apps" porque leyendo vi que serían más innovadoras que las _AMP Pages_.
   - [Tu primera Progressive Web App](https://developers.google.com/web/fundamentals/codelabs/your-first-pwapp/?hl=es)
   - [¿Por qué tanto escándalo?](https://developers.google.com/web/fundamentals/primers/promises?hl=es#whats-all-the-fuss-about)
@@ -5,10 +13,6 @@
   - [Chrome DevTools](https://developers.google.com/web/tools/chrome-devtools/?hl=es): para aprender más sobre debugguing porque es necesario para entender cómo trabaja JavaScript y jQuery.
     - [Comenzar a depurar JavaScript en Chrome DevTools](https://developers.google.com/web/tools/chrome-devtools/javascript/?hl=es)
     - [JavaScript Debugging Reference](https://developers.google.com/web/tools/chrome-devtools/javascript/reference?hl=es)
-
-* [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 27 del PDF2
-
-***
 
 * 18/06/18 - Clase 8: funciones de Javascript e introducción a jQuery.
   - Creé [social-cs](https://sidval.github.io/www/testing/betas/social-cs.html) para CSAP.
