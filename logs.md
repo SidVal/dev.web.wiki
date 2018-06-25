@@ -1,6 +1,6 @@
-* 25/06/18 - Lecturas sobre jQuery: https://learn.jquery.com
-  - https://jquerymobile.com/
-  - https://jqueryui.com/
+* 25/06/18 - Lecturas sobre jQuery: https://learn.jquery.com; https://jquerymobile.com y https://jqueryui.com/
+  - Lectura del PDF2, ediciones en [`/js/`](https://sidval.github.io/dev.web/#/c/js/) y [`/jquery/`](https://sidval.github.io/dev.web/#/c/jquery/)
+  - Si JS es JavaScript, no usar JQ para jQuery. Ya existe [`jq`](https://stedolan.github.io/jq/).
 
 * [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 27 del PDF2
 
