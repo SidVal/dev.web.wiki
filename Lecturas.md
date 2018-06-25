@@ -27,6 +27,13 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 
 ***
 
+## jQuery
+
+* [Manual de jQuery en español](https://www.desarrolloweb.com/manuales/manual-jquery.html)
+* [Tutorial jQuery](https://francescricart.com/tutorial-jquery/)
+
+***
+
 ## Node
 
 * [Node](https://nodejs.org/es/)
@@ -120,6 +127,13 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 
   - [TypeScript Docs](https://www.typescriptlang.org/docs/home.html)
   - [TypeScript Types](https://www.typescriptlang.org/docs/handbook/basic-types.html)
+
+***
+
+## JQuery
+
+* [W3Schools: jQuery](https://www.w3schools.com/jquery/default.asp)
+* [Bootstrap + jQuery](https://bootsnipp.com/tags/jquery)
 
 ***
 
