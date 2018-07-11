@@ -1,11 +1,13 @@
+* 11/07/18 - Tengo algo abandonado este proyecto ... 👎 
+
+* [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 27 del PDF2
+
+***
 * 25/06/18 - Lecturas sobre jQuery: https://learn.jquery.com; https://jquerymobile.com y https://jqueryui.com/
   - Lectura del PDF2, ediciones en [`/js/`](https://sidval.github.io/dev.web/#/c/js/) y [`/jquery/`](https://sidval.github.io/dev.web/#/c/jquery/)
   - Se editaron distintas [Wiki:lecturas](https://github.com/SidVal/dev.web/wiki/Lecturas) sobre jQuery (tanto en español, como en ingles).
   - Si JS es JavaScript, no usar JQ para jQuery. Ya existe [`jq`](https://stedolan.github.io/jq/).
 
-* [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 27 del PDF2
-
-***
 
 * 19/08/18 - Lecturas relacionadas a "Progressive Web Apps" porque leyendo vi que serían más innovadoras que las _AMP Pages_.
   - [Tu primera Progressive Web App](https://developers.google.com/web/fundamentals/codelabs/your-first-pwapp/?hl=es)
