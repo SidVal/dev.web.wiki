@@ -1,4 +1,5 @@
 * 11/07/18 - Tengo algo abandonado este proyecto ... 👎 
+  - Ayer (10/07/18) a las 17:20 hs el profe nos avisó que no íbamos a tener clases por "receso invernal" de la UTN.
 
 * [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 27 del PDF2
 
