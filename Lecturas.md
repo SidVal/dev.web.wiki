@@ -141,6 +141,7 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 
 - [Node](https://nodejs.org/en/)
 - [Mastering Node](http://visionmedia.github.io/masteringnode/book.html) - _Incomplete_
+- [How I built a job scraping web app using Node.js](https://medium.freecodecamp.org/how-i-built-a-job-scraping-web-app-using-node-js-and-indreed-7fbba124bbdc)
 
 ***
 
@@ -190,6 +191,8 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 * [Where Lines Break is Complicated. Here’s all the Related CSS and HTML](https://css-tricks.com/where-lines-break-is-complicated-heres-all-the-related-css-and-html/)
 * [In defense of Functional CSS](https://www.mikecr.it/ramblings/functional-css/)
 * [Layouts With CSS: Flexbox or Grid?](https://www.noupe.com/design/layouts-css-flexbox-grid.html)
+* [The Complete Illustrated Flexbox Tutorial](https://medium.freecodecamp.org/the-complete-illustrated-flexbox-tutorial-d35c085dbf35)
+* [How I dropped 250KB of dead CSS weight with PurgeCSS](https://medium.freecodecamp.org/how-i-dropped-250kb-of-dead-css-weight-with-purgecss-28821049fb)
 
 ### SASS
 
