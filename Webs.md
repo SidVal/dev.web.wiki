@@ -26,3 +26,7 @@ Una sencilla librería Javascript para la creación de páginas web con desplaza
 
 [Popmotion](https://popmotion.io/) es una biblioteca de animación de JavaScript funcional. Comparado con otras bibliotecas como GreenSock o Anime.js, Popmotion es de bajo nivel y no sofisticado. Contiene un montón de características, como la física de primavera y el seguimiento de puntero, en un tamaño de archivo muy pequeño (11.5kb). Permite a los desarrolladores escribir sus propias características utilizando funciones simples, en lugar de esperar a que el autor de la biblioteca las agregue.
 
+### Hapi
+
+[HapiJS](https://hapijs.com/) permite a los desarrolladores centrarse en escribir lógica de aplicación reutilizable en lugar de perder tiempo construyendo infraestructura.
+
