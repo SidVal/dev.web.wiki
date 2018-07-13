@@ -229,6 +229,7 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 ### Others
 
 - [Web Fundamentals](https://developers.google.com/web/fundamentals/)
+- [Web Architecture 101](https://engineering.videoblocks.com/web-architecture-101-a3224e126947)
 - [Introduction to Web Accessibility](https://webaim.org/intro/)
 - [atomic design](http://bradfrost.com/blog/post/atomic-web-design/)
 - [Atomic Design: How to Design a Modular Website](https://www.noupe.com/design/atomic-design-how-to-design-a-modular-website.html)
@@ -237,6 +238,8 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 - [Using ARIA in html](https://www.w3.org/TR/aria-in-html/)
 - [Glossary](https://developers.google.com/web/fundamentals/glossary)
 - [Setup Jekyll Github CloudFlare SSL](https://hackernoon.com/how-to-setup-your-jekyll-website-with-free-web-hosting-ssl-and-a-custom-domain-4056ff862ca1)
+- [REST vs. GraphQL: A Critical Review](https://blog.goodapi.co/rest-vs-graphql-a-critical-review-5f77392658e7)
+- [Visual Studio Code Can Do That?](https://medium.com/@smashingmag/visual-studio-code-can-do-that-2f33016d7f50)
 - https://devdocs.io/ 
 - https://redux.js.org/basics
 
