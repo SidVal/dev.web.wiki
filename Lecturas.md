@@ -7,6 +7,7 @@ Si hay tiempo, es bueno darle una lectura a estas páginas
 * [Lenguaje JavaScript](https://lenguajejs.com/)
 * [Manual JavaScript](https://desarrolloweb.com/javascript/)
 * [Referencia de ECMAScript 5.1](https://www.todojs.com/ref/javascript/)
+* [15 HTML element methods you’ve potentially never heard of](https://hackernoon.com/15-html-element-methods-youve-potentially-never-heard-of-fc6863e41b2a)
 * <details><summary>The Right Way (los conceptos más importantes)</summary>
 
   [JavaScript: The Right Way](http://jstherightway.org/es-es/)
