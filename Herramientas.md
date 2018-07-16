@@ -28,3 +28,7 @@ Is a free collection of 180 linear gradients that you can use as content backdro
 
 * http://www.zondicons.com/
 * https://fontawesome.com/
+
+### Fonts
+
+* https://fontdatabase.app/index.html
