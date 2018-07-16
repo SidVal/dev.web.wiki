@@ -241,6 +241,7 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 - [Setup Jekyll Github CloudFlare SSL](https://hackernoon.com/how-to-setup-your-jekyll-website-with-free-web-hosting-ssl-and-a-custom-domain-4056ff862ca1)
 - [REST vs. GraphQL: A Critical Review](https://blog.goodapi.co/rest-vs-graphql-a-critical-review-5f77392658e7)
 - [Visual Studio Code Can Do That?](https://medium.com/@smashingmag/visual-studio-code-can-do-that-2f33016d7f50)
+- [GraphQL: front-end queries made easy](https://medium.freecodecamp.org/graphql-front-end-queries-made-easy-68e9d9ded283)
 - https://devdocs.io/ 
 - https://redux.js.org/basics
 
