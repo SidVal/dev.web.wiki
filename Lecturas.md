@@ -244,6 +244,7 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 - [Visual Studio Code Can Do That?](https://medium.com/@smashingmag/visual-studio-code-can-do-that-2f33016d7f50)
 - [GraphQL: front-end queries made easy](https://medium.freecodecamp.org/graphql-front-end-queries-made-easy-68e9d9ded283)
 - [Introducing React-Static — A progressive static-site framework for React!](https://medium.com/@tannerlinsley/%EF%B8%8F-introducing-react-static-a-progressive-static-site-framework-for-react-3470d2a51ebc)
+- [Calling all web developers: here’s why you should be using Firefox](https://www.jotform.com/blog/why-use-firefox/)
 - https://devdocs.io/ 
 - https://redux.js.org/basics
 
