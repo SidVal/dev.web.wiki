@@ -45,7 +45,9 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 
 ## Angular
 
-* [Angular 6: un repaso a las novedades](https://www.campusmvp.es/recursos/post/angular-6-un-repaso-a-las-novedades.aspx)
+- [Ver readme de `/c/angularjs`](https://github.com/SidVal/dev.web/blob/master/docs/c/angularjs/README.md)
+- [Angular 6: un repaso a las novedades](https://www.campusmvp.es/recursos/post/angular-6-un-repaso-a-las-novedades.aspx)
+
 
 ***
 
@@ -149,6 +151,7 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 
 ## Angular
 
+- [Ver readme de `/c/angularjs`](https://github.com/SidVal/dev.web/blob/master/docs/c/angularjs/README.md)
 - [Creating Beautiful Apps with Angular Material](https://auth0.com/blog/creating-beautiful-apps-with-angular-material/)
 - [What's New in Angular 6](https://www.telerik.com/blogs/whats-new-in-angular-6)
 - [Understanding ViewEncapsulation in Angular](https://www.infragistics.com/community/blogs/b/infragistics/posts/understanding-viewencapsulation-in-angular)
@@ -260,3 +263,4 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 
 - [How to Build Self-Hosted (Private) Cloud For Free](https://www.hongkiat.com/blog/build-private-cloud-for-free-using-nextcloud/)
 - [Excercism: How it Works: For New Developers](http://exercism.io/how-it-works/newbie)
+- [NativeScript](https://nativescript-vue.org/) by VUE.
