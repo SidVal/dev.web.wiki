@@ -159,6 +159,14 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 
 ***
 
+## VUE
+
+- [How To Build Vue Components Like A Pro ](https://blog.bitsrc.io/how-to-build-vue-components-like-a-pro-fd89fd4d524d)
+- [NativeScript](https://nativescript-vue.org/) by VUE.
+- [React vs. Vue (vs. Angular)](https://medium.com/fundbox-engineering/react-vs-vue-vs-angular-163f1ae7be56)
+
+***
+
 ## Express
 
 * [Express/Node introduction](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/Introduction)
@@ -263,4 +271,4 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 
 - [How to Build Self-Hosted (Private) Cloud For Free](https://www.hongkiat.com/blog/build-private-cloud-for-free-using-nextcloud/)
 - [Excercism: How it Works: For New Developers](http://exercism.io/how-it-works/newbie)
-- [NativeScript](https://nativescript-vue.org/) by VUE.
+- [How To Make Your Web Apps Mobile-Friendly](https://blog.bitsrc.io/how-to-make-your-web-apps-mobile-friendly-85bad8736dbf)
