@@ -214,11 +214,12 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 
 ### Responsive
 
-* Responsive >> [Progressive web apps](https://developer.mozilla.org/en-US/Apps/Progressive)
+- Responsive >> [Progressive web apps](https://developer.mozilla.org/en-US/Apps/Progressive)
   Progressive web apps (PWAs) take traditional web sites/applications — with all of the advantages the web brings — and add a number of features that give them many of the user experience advantages of native apps. This set of docs tells you all you need to know.
 
-* [Generate your Progressive Web App](https://www.pwabuilder.com)
-* [Your First Progressive Web App](https://developers.google.com/web/fundamentals/codelabs/your-first-pwapp/?hl=en)
+- [Generate your Progressive Web App](https://www.pwabuilder.com)
+- [Your First Progressive Web App](https://developers.google.com/web/fundamentals/codelabs/your-first-pwapp/?hl=en)
+- [Building a progressive web app (PWA): No React, no Angular, no Vue](https://blog.logrocket.com/building-a-progressive-web-app-pwa-no-react-no-angular-no-vue-aefdded3b5e)
 
 
 ***
