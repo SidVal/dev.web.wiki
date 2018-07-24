@@ -1,3 +1,7 @@
+* 24/07/18 - Clase 11
+  - Ver: https://github.com/SebastianM/angular-google-maps para agregar a algún lado =)
+  - Hubo muchos cambios en el repositorio [dev-web](https://github.com/SidVal/dev.web/commits/master)
+
 * 11/07/18 - Tengo algo abandonado este proyecto ... 👎 
   - Ayer (10/07/18) a las 17:20 hs el profe nos avisó que no íbamos a tener clases por "receso invernal" de la UTN.
 
