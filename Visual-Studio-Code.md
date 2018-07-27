@@ -37,6 +37,7 @@ Tener en cuenta [**atajos del teclado**](https://code.visualstudio.com/shortcuts
 * AutoTag Rename
 * Color Info
 * Beautify que cuando guarda se autoformatea el código para que quede más presentable.
+* [Top JavaScript VSCode Extensions for Faster Development](https://codeburst.io/top-javascript-vscode-extensions-for-faster-development-c687c39596f5)
 
 ### Linters
 
