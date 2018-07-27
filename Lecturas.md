@@ -143,9 +143,11 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 ## Node
 
 - [Node](https://nodejs.org/en/)
+  - [Node: Debugging Guide](https://nodejs.org/en/docs/guides/debugging-getting-started/)
 - [Mastering Node](http://visionmedia.github.io/masteringnode/book.html) - _Incomplete_
 - [How I built a job scraping web app using Node.js](https://medium.freecodecamp.org/how-i-built-a-job-scraping-web-app-using-node-js-and-indreed-7fbba124bbdc)
 - [What exactly is Node.js?](https://medium.freecodecamp.org/what-exactly-is-node-js-ae36e97449f5)
+- [Supercharge your debugging experience for Node.js](https://medium.com/@wesharehoodies/supercharge-your-debugging-experience-for-node-js-3f0ddfaffbb2) ☆
 
 ***
 
