@@ -222,9 +222,9 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 
 ## Bootstrap
 
-- [Learn Bootstrap](https://www.sitepoint.com/learn/bootstrap/)
-- [Bootstrap Grid: Mastering the Most Useful Flexbox Properties](https://www.sitepoint.com/bootstrap-grid-mastering-flexbox/)
-- [A Beginner’s Guide to the Latest Bootstrap Utility Classes](https://www.sitepoint.com/bootstrap-utility-classes/)
+- [Dev-Web: Bootstrap](https://sidval.github.io/dev.web/#/c/bootstrap/)
+
+>NO agregar más contenido aquí., hacerlo directamente al root [`/c/bootstrap/`](https://github.com/SidVal/dev.web/tree/master/docs/c/bootstrap)
 
 ***
 
