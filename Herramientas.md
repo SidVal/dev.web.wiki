@@ -30,6 +30,9 @@ Is a free collection of 180 linear gradients that you can use as content backdro
 * https://fontawesome.com/
 * http://glyphicons.com/
 * http://entypo.com/
+* https://linearicons.com/free
+* https://ionicons.com/
+* http://simplelineicons.com/
 
 ### Fonts
 
