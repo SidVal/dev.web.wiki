@@ -37,9 +37,7 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 
 ## Node
 
-* [Node](https://nodejs.org/es/)
-* [La guía de Node en español](http://nodejskoans.com/)
-* [El Libro para Principiantes en Node.js](https://www.nodebeginner.org/index-es.html)
+> Contenido migrado a [`/c/node/`](https://sidval.github.io/dev.web/#/c/node/) - *no actualizar más en esta parte del wiki*
 
 ***
 
@@ -142,12 +140,7 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 
 ## Node
 
-- [Node](https://nodejs.org/en/)
-  - [Node: Debugging Guide](https://nodejs.org/en/docs/guides/debugging-getting-started/)
-- [Mastering Node](http://visionmedia.github.io/masteringnode/book.html) - _Incomplete_
-- [How I built a job scraping web app using Node.js](https://medium.freecodecamp.org/how-i-built-a-job-scraping-web-app-using-node-js-and-indreed-7fbba124bbdc)
-- [What exactly is Node.js?](https://medium.freecodecamp.org/what-exactly-is-node-js-ae36e97449f5)
-- [Supercharge your debugging experience for Node.js](https://medium.com/@wesharehoodies/supercharge-your-debugging-experience-for-node-js-3f0ddfaffbb2) ☆
+> Contenido migrado a [`/c/node/`](https://sidval.github.io/dev.web/#/c/node/) - **no actualizar más en esta parte del wiki**
 
 ***
 
