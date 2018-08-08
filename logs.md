@@ -1,3 +1,7 @@
+08/08/2018 - Se agregaron badges de https://badgen.net/
+  - Vengo muy atrasado con la anotación de logs. Si sirve de algo, he estado muy ocupado mejorando la documentación del repo: https://github.com/SidVal/dev.web/commits/master
+
+***
 * 24/07/18 - Clase 11
   - Ver: https://github.com/SebastianM/angular-google-maps para agregar a algún lado =)
   - Hubo muchos cambios en el repositorio [dev-web](https://github.com/SidVal/dev.web/commits/master)
@@ -7,7 +11,6 @@
 
 * [Última lectura web](https://developer.mozilla.org/es/docs/Learn/CSS/Introduction_to_CSS/Modelo_cajas) y página 27 del PDF2
 
-***
 * 25/06/18 - Lecturas sobre jQuery: https://learn.jquery.com; https://jquerymobile.com y https://jqueryui.com/
   - Lectura del PDF2, ediciones en [`/js/`](https://sidval.github.io/dev.web/#/c/js/) y [`/jquery/`](https://sidval.github.io/dev.web/#/c/jquery/)
   - Se editaron distintas [Wiki:lecturas](https://github.com/SidVal/dev.web/wiki/Lecturas) sobre jQuery (tanto en español, como en ingles).
