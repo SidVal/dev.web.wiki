@@ -227,6 +227,11 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 - [Quick Start with Node.JS](http://mongodb.github.io/node-mongodb-native/2.2/quick-start/quick-start/)
 - [Introduction to MongoDB](https://docs.mongodb.com/manual/introduction/)
 - [Reference](https://docs.mongodb.com/manual/reference/)
+- [The SQL vs NoSQL Difference: MySQL vs MongoDB](https://medium.com/xplenty-blog/the-sql-vs-nosql-difference-mysql-vs-mongodb-32c9980e67b2)
+- [Using Promises, async / await with MongoDB](https://medium.com/@rossbulat/using-promises-async-await-with-mongodb-613ed8243900)
+- [Building an async / await Promise Based MongoDB Query Library](https://medium.com/@rossbulat/building-an-async-await-promise-based-mongodb-query-library-7312003b0cf4)
+- [Build a Project Management Tool with Vue.js, node.js and Apollo — Part1](https://medium.com/@kenzotakahashi2/build-a-project-management-software-with-vue-js-and-apollo-part1-d12ee75a7641)
+
 
 ***
 
