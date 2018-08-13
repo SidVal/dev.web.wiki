@@ -17,6 +17,7 @@ Otros:
 
 * [Top Javascript GitHub developers worldwide](http://git-awards.com/users?language=javascript)
 * [Top Css GitHub developers worldwide](http://git-awards.com/users?language=css)
+* [Badges de GitHub](https://github.com/badges/shields)
 
 
 ***
