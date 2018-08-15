@@ -1,7 +1,16 @@
-08/08/2018 - Se agregaron badges de https://badgen.net/
-  - Vengo muy atrasado con la anotación de logs. Si sirve de algo, he estado muy ocupado mejorando la documentación del repo: https://github.com/SidVal/dev.web/commits/master
+* 15/08/2018 - Renuevo suscripción a [medium](https://sidval.github.io/dev.web/#/medium) anual. Había probado hasta el 14/08 la suscripción mensual, y me ha llamado la atención la cantidad de contenido de calidad que tiene la plataforma. Hay muchas marcas, y artículos muy -pero muy- buenos, así que vamos a apostar a un año de contenido. Lectura diaria, conocimiento, y nuevos retos que serán publicados en mi [repo de ideas](https://sidval.github.io/SidV/#/ideas/).
+
 
 ***
+
+* 14/08/2018 - La clase 14: como venía anticipando en otras clases, hacer seguimiento de un curso que se da en vivo (en linea), y que no se brinda contenido previo a la clase, para ir entendiendo qué se está haciendo, por qué se usa cada función, para qué se escribe el código, es muy difícil de seguir.
+  - Nuevamente termino con la cabeza quemada, la única forma que encontré de seguir la clase, lo más eficiente posible, es abrir un _block de notas_, ponerlo arriba del _GoToMeeting_, y a medida que el profe va escribiendo línea por línea, ir escribiendo en el block de notas los códigos. **Hay que ser muy rápido _tipeando_, y tener en claro varias palabras claves (por supuesto en ingles)**.
+  - El final de la clase, si bien después de pelear 100 veces con varios códigos -ya que el block de notas no es como el Visual Code que te explica dónde están los errores de syntaxis, mi código terminó funcionando, pero no la página completa porque al final de la clase empezaron a aparecer -en la clase-, páginas completas (copiadas y pegadas) que no daban tiempo ni a leer el código para saber lo que hacían. **Así se dio la clase**
+
+* 08/08/2018 - Se agregaron badges de https://badgen.net/
+  - Vengo muy atrasado con la anotación de logs. Si sirve de algo, he estado muy ocupado mejorando la documentación del repo: https://github.com/SidVal/dev.web/commits/master
+
+
 * 24/07/18 - Clase 11
   - Ver: https://github.com/SebastianM/angular-google-maps para agregar a algún lado =)
   - Hubo muchos cambios en el repositorio [dev-web](https://github.com/SidVal/dev.web/commits/master)
