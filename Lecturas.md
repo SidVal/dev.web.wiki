@@ -2,29 +2,7 @@ Si hay tiempo, es bueno darle una lectura a estas páginas
 
 # JavaScript Español
 
-* [Fundamentos de JavaScript](https://developer.mozilla.org/es/docs/Learn/Getting_started_with_the_web/JavaScript_basics)
-* [Guía de JavaScript](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide)
-* [Lenguaje JavaScript](https://lenguajejs.com/)
-* [Manual JavaScript](https://desarrolloweb.com/javascript/)
-* [Referencia de ECMAScript 5.1](https://www.todojs.com/ref/javascript/)
-* [15 HTML element methods you’ve potentially never heard of](https://hackernoon.com/15-html-element-methods-youve-potentially-never-heard-of-fc6863e41b2a)
-* <details><summary>The Right Way (los conceptos más importantes)</summary>
-
-  [JavaScript: The Right Way](http://jstherightway.org/es-es/)
-  * Una buena referencia sobre las versiones, documentación, noticias y demás sobre JavaScript puede encontrarse en la [Red de Desarrolladores de Mozilla](https://developer.mozilla.org/es/docs/Web/JavaScript).
-  * [Principios para escribir JavaScript consistente e idiomático](https://github.com/rwaldron/idiomatic.js/tree/master/translations/es_ES)
-  * [Introducción a JavaScript Orientado a Objetos](https://developer.mozilla.org/es/docs/Web/JavaScript/Introducci%C3%B3n_a_JavaScript_orientado_a_objetos)
-JavaScript tiene un fuerte enfoque de programación orientada a objetos, a pesar de algunos debates que tienen lugar debido a las diferencias de la orientación a objetos en Javascript comparado con otros lenguajes.
-  * [Funciones Anónimas](http://helephant.com/2008/08/23/javascript-anonymous-functions/)
-Funciones anónimas que son declaradas dinámicamente en tiempo de ejecución. Son llamadas anónimas porque no poseen un nombre de la misma manera que las funciones normales.
-  * [Las funciones son objetos de primera clase en JavaScript](http://helephant.com/2008/08/19/functions-are-first-class-objects-in-javascript/)
-Las funciones en JavaScript son objetos de primera clase. Esto significa que las funciones son simplemente un tipo de objeto especial, con las cuales se pueden hacer las mismas cosas que cualquier otro objeto podría hacer.
-  * [Loose Typing](http://blog.jeremymartin.name/2008/03/understanding-loose-typing-in.html) (Tipado Blando) - _Enlace en inglés_
-
-  </details>
-Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en lenguajes de scripting y/o interpretados. Para estos desarrolladores, el concepto y las implicaciones de las variables de tipado blando quizas son de segunda naturaleza. Como siempre, el crecimiento explosivo en demanda para aplicaciones web modernas, ha resultado en un crecimiento en el número de desarrolladores back-end que han tenido que meter sus manos en tecnologías del lado del cliente. Muchos de estos programadores llegan experiencia en lenguajes de tipado fuerte, tales como C# o Java, y le resultan desconocidas las libertades y las potenciales trampas envueltas en el trabajo con variables de tipado blando.
-* [Promesas de JavaScript: Introducción](https://developers.google.com/web/fundamentals/primers/promises)
-* [Service Workers: introducción](https://developers.google.com/web/fundamentals/primers/service-workers/)
+>**[Migrado a las lecturas de [/c/js](https://sidval.github.io/dev.web/#/c/js/)]**
 
 ***
 
@@ -99,28 +77,7 @@ Para muchos desarrolladores front-end, JavaScript fue su primera experiencia en 
 
 # JavaScript Inglés
 
-- [JavaScript basics](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics)
-  - [JavaScript data types and data structures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
-  - [Expressions and operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators)
-- [JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
-- [JavaScript The Right Way](http://jstherightway.org) - An easy-to-read, quick reference for JS best practices, accepted coding standards, and links around the Web.
-- [Google JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html) - This document serves as the complete definition of Google’s coding standards for source code in the JavaScript programming language.
-- [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript) - A mostly reasonable approach to JavaScript.
-- [JavaScript Style Guides And Beautifiers](https://addyosmani.com/blog/javascript-style-guides-and-beautifiers/)
-- [JavaScript Style Guide and Coding Conventions](https://www.w3schools.com/js/js_conventions.asp)
-- [Code Conventions for the JavaScript](http://crockford.com/javascript/code.html)
-- [Javascript Clean Code](https://github.com/ryanmcdermott/clean-code-javascript) - Software engineering principles, from Robert C. Martin's book [Clean Code](https://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882), adapted for JavaScript.
-- [Style Guide](https://google.github.io/styleguide/javascriptguide.xml) by Google
-- [How to start with JavaScript Programming](http://jugoncalv.es/blog/javascript/how-to-start-with-javascript)
-- https://devdocs.io/javascript/
-- http://jargon.js.org/
-- [Universal JavaScript](https://cdb.reacttraining.com/universal-javascript-4761051b7ae9)
-- [Best of JS](https://bestof.js.org/)
-- [A Beginner's Guide to Regular Expressions in JavaScript](https://code.tutsplus.com/tutorials/a-beginners-guide-to-regular-expressions-in-javascript--cms-31130)
-- [JavaScript async/await: The Good Part, Pitfalls and How to Use](https://hackernoon.com/javascript-async-await-the-good-part-pitfalls-and-how-to-use-9b759ca21cda)
-- [Create JavaScript-Powered Data Charts With Billboard.js](https://www.hongkiat.com/blog/create-javascript-powered-data-charts-billboardjs/)
-- [JavaScript Alert ⚠ Boxes and Customized Alert Banners 🚩 [Tutorial]](https://love2dev.com/blog/custom-javascript-alert/)
-- [Level up your programming skills (JS)](http://exercism.io/languages/javascript/about)
+>**[Migrado a las lecturas de [/c/js](https://sidval.github.io/dev.web/#/c/js/)]**
 
 ***
 
