@@ -190,6 +190,16 @@ Si hay tiempo, es bueno darle una lectura a estas páginas
 - [Building an async / await Promise Based MongoDB Query Library](https://medium.com/@rossbulat/building-an-async-await-promise-based-mongodb-query-library-7312003b0cf4)
 - [Build a Project Management Tool with Vue.js, node.js and Apollo — Part1](https://medium.com/@kenzotakahashi2/build-a-project-management-software-with-vue-js-and-apollo-part1-d12ee75a7641)
 
+***
+
+### React
+
+- [Introducing React-Static — A progressive static-site framework for React!](https://medium.com/@tannerlinsley/%EF%B8%8F-introducing-react-static-a-progressive-static-site-framework-for-react-3470d2a51ebc)
+- [**create-react-app**](https://github.com/facebookincubator/create-react-app)** — **Learn the quickest way to get started with React.
+- [**react-router**](https://github.com/ReactTraining/react-router)** — **Simple routing for React.
+- [Navigating the React.JS Ecosystem](https://www.toptal.com/react/navigating-the-react-ecosystem)
+- Official React [Tutorial](https://facebook.github.io/react/tutorial/tutorial.html)
+
 
 ***
 
@@ -208,7 +218,6 @@ Si hay tiempo, es bueno darle una lectura a estas páginas
 - [REST vs. GraphQL: A Critical Review](https://blog.goodapi.co/rest-vs-graphql-a-critical-review-5f77392658e7)
 - [Visual Studio Code Can Do That?](https://medium.com/@smashingmag/visual-studio-code-can-do-that-2f33016d7f50)
 - [GraphQL: front-end queries made easy](https://medium.freecodecamp.org/graphql-front-end-queries-made-easy-68e9d9ded283)
-- [Introducing React-Static — A progressive static-site framework for React!](https://medium.com/@tannerlinsley/%EF%B8%8F-introducing-react-static-a-progressive-static-site-framework-for-react-3470d2a51ebc)
 - [Calling all web developers: here’s why you should be using Firefox](https://www.jotform.com/blog/why-use-firefox/)
 - https://devdocs.io/ 
 - https://redux.js.org/basics
