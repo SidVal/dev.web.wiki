@@ -1,4 +1,5 @@
 * 15/08/2018 - Renuevo suscripción a [medium](https://sidval.github.io/dev.web/#/medium) anual. Había probado hasta el 14/08 la suscripción mensual, y me ha llamado la atención la cantidad de contenido de calidad que tiene la plataforma. Hay muchas marcas, y artículos muy -pero muy- buenos, así que vamos a apostar a un año de contenido. Lectura diaria, conocimiento, y nuevos retos que serán publicados en mi [repo de ideas](https://sidval.github.io/SidV/#/ideas/).
+  - Curación hasta [**fullstack**](https://sidval.github.io/dev.web/#/c/fullstack) de éste [interesante artículo](https://codeburst.io/the-ultimate-guide-to-learning-full-stack-web-development-in-6-months-for-30-72b3854a7458).
 
 
 ***
