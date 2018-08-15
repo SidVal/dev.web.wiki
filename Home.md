@@ -19,6 +19,16 @@ Otros:
 * [Top Css GitHub developers worldwide](http://git-awards.com/users?language=css)
 * [Badges de GitHub](https://github.com/badges/shields)
 
+***
+
+## Accesos directos
+
+Enlaces para edición del repo:
+
+- [Contenido](https://github.com/SidVal/dev.web/tree/master/docs/c)
+- [Curso](https://github.com/SidVal/dev.web/tree/master/docs/curso)
+- [Personal](https://github.com/SidVal/dev.web/tree/master/docs/personal)
+- [Unidades](https://github.com/SidVal/dev.web/tree/master/docs/u)
 
 ***
 
