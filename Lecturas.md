@@ -200,6 +200,7 @@ Si hay tiempo, es bueno darle una lectura a estas páginas
 - [Navigating the React.JS Ecosystem](https://www.toptal.com/react/navigating-the-react-ecosystem)
 - Official React [Tutorial](https://facebook.github.io/react/tutorial/tutorial.html)
 - [How To Write Better Code In React](https://blog.bitsrc.io/how-to-write-better-code-in-react-best-practices-b8ca87d462b0)
+- [5 Tools For Faster Development In React](https://blog.bitsrc.io/5-tools-for-faster-development-in-react-676f134050f2)
 
 
 ***
