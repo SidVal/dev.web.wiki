@@ -195,10 +195,11 @@ Si hay tiempo, es bueno darle una lectura a estas páginas
 ### React
 
 - [Introducing React-Static — A progressive static-site framework for React!](https://medium.com/@tannerlinsley/%EF%B8%8F-introducing-react-static-a-progressive-static-site-framework-for-react-3470d2a51ebc)
-- [**create-react-app**](https://github.com/facebookincubator/create-react-app)** — **Learn the quickest way to get started with React.
-- [**react-router**](https://github.com/ReactTraining/react-router)** — **Simple routing for React.
+- [create-react-app](https://github.com/facebookincubator/create-react-app) — Learn the quickest way to get started with React.
+- [react-router](https://github.com/ReactTraining/react-router) — Simple routing for React.
 - [Navigating the React.JS Ecosystem](https://www.toptal.com/react/navigating-the-react-ecosystem)
 - Official React [Tutorial](https://facebook.github.io/react/tutorial/tutorial.html)
+- [How To Write Better Code In React](https://blog.bitsrc.io/how-to-write-better-code-in-react-best-practices-b8ca87d462b0)
 
 
 ***
