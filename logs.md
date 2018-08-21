@@ -1,8 +1,8 @@
-* 15/08/2018 - Renuevo suscripción a [medium](https://sidval.github.io/dev.web/#/medium) anual. Había probado hasta el 14/08 la suscripción mensual, y me ha llamado la atención la cantidad de contenido de calidad que tiene la plataforma. Hay muchas marcas, y artículos muy -pero muy- buenos, así que vamos a apostar a un año de contenido. Lectura diaria, conocimiento, y nuevos retos que serán publicados en mi [repo de ideas](https://sidval.github.io/SidV/#/ideas/).
-  - Curación hasta [**fullstack**](https://sidval.github.io/dev.web/#/c/fullstack) de éste [interesante artículo](https://codeburst.io/the-ultimate-guide-to-learning-full-stack-web-development-in-6-months-for-30-72b3854a7458).
-
+21/08/2018 - Qué será de la clase 15... 
 
 ***
+* 15/08/2018 - Renuevo suscripción a [medium](https://sidval.github.io/dev.web/#/medium) anual. Había probado hasta el 14/08 la suscripción mensual, y me ha llamado la atención la cantidad de contenido de calidad que tiene la plataforma. Hay muchas marcas, y artículos muy -pero muy- buenos, así que vamos a apostar a un año de contenido. Lectura diaria, conocimiento, y nuevos retos que serán publicados en mi [repo de ideas](https://sidval.github.io/SidV/#/ideas/).
+  - Curación hasta [**fullstack**](https://sidval.github.io/dev.web/#/c/fullstack) de éste [interesante artículo](https://codeburst.io/the-ultimate-guide-to-learning-full-stack-web-development-in-6-months-for-30-72b3854a7458).
 
 * 14/08/2018 - La clase 14: como venía anticipando en otras clases, hacer seguimiento de un curso que se da en vivo (en linea), y que no se brinda contenido previo a la clase, para ir entendiendo qué se está haciendo, por qué se usa cada función, para qué se escribe el código, es muy difícil de seguir.
   - Nuevamente termino con la cabeza quemada, la única forma que encontré de seguir la clase, lo más eficiente posible, es abrir un _block de notas_, ponerlo arriba del _GoToMeeting_, y a medida que el profe va escribiendo línea por línea, ir escribiendo en el block de notas los códigos. **Hay que ser muy rápido _tipeando_, y tener en claro varias palabras claves (por supuesto en ingles)**.
