@@ -1,4 +1,10 @@
 22/08/18 - Quiero buscar info sobre cómo crear un ABM (cualquier ejemplo) con NodeJS + Angular5. 
+  - Cursos para analizar: 
+    - [Angular: De cero a experto creando aplicaciones (Angular 6+)](https://www.udemy.com/angular-2-fernando-herrera/) - 10 usd
+    - [Curso de Angular 6 - Desde cero hasta profesional](https://www.udemy.com/curso-de-angular-4-desde-cero-hasta-profesional/) - 10 usd
+    - [Desarrollo web con JavaScript, Angular, NodeJS y MongoDB](https://www.udemy.com/desarrollo-web-con-javascript-angular-nodejs-y-mongodb/) - 10 usd
+    - [Desarrollar una red social con JavaScript, Angular y NodeJS](https://www.udemy.com/desarrollar-una-red-social-con-javascript-angular-y-nodejs-mongodb/) - 10 usd
+    - [Master en JavaScript: Aprender JS, jQuery, Angular 6, NodeJS](https://www.udemy.com/master-en-javascript-aprender-js-jquery-angular-nodejs-y-mas/) - 10 usd
 
 ***
 21/08/2018 - La clase 15, arrancó copiando la clase 14, y explicando los `js` que se usaban. Luego fue agregándole funcionalidades para agregar cosas a la lista que se guardaban en MongoDB. **Debo repasar el video pq en una parte me perdí y no pude entender más** (ja-ja-ja).
