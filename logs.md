@@ -1,3 +1,10 @@
+30/08/18 - Generé un documento separado para la parte del final: [edit: `/curso/final.md`](https://github.com/SidVal/dev.web/blob/master/docs/curso/final.md).
+
+***
+
+28/08/18 - Última clase. Un laberinto de códigos y explicaciones que no se entendían ni para qué se daban. Lo único claro que salió de ésta clase es cómo y cuándo debía presentarse el trabajo final.
+  - Trabajo Final: se presenta versión preliminar el día 18/09, que si está OK, se aprueba y si quedan observaciones lo devuelve para presentarse la versión final el día 25/09.
+
 22/08/18 - Quiero buscar info sobre cómo crear un ABM (cualquier ejemplo) con NodeJS + Angular5.
   - En la tarea, me encontré con la palabra "CRUD", y de la [primer lectura](https://fernando-gaitan.com.ar/crud-con-angular-node-js-y-mongodb-parte-1/) que hice sobre el tema, llegué a la conclusión de que CRUD es lo que busco, ya que es: `cómo agregar, listar, modificar y eliminar registros`. 
   - Si pasamos de buscar `abm node angular` a `crud node angular mongodb`, y a la vez le agregamos que queremos los resultados del último mes, en google, las cosas cambian. Para empezar, el término "ABM" es un término en español, así que los resultados en su mayoría son en ese idioma, mientras que buscando el término CRUD, la mayoría de los resultados están en inglés.
@@ -13,7 +20,8 @@
     - [Desarrollar una red social con JavaScript, Angular y NodeJS](https://www.udemy.com/desarrollar-una-red-social-con-javascript-angular-y-nodejs-mongodb/) - 10 usd
     - [Master en JavaScript: Aprender JS, jQuery, Angular 6, NodeJS](https://www.udemy.com/master-en-javascript-aprender-js-jquery-angular-nodejs-y-mas/) - 10 usd
 
-***
+
+
 21/08/2018 - La clase 15, arrancó copiando la clase 14, y explicando los `js` que se usaban. Luego fue agregándole funcionalidades para agregar cosas a la lista que se guardaban en MongoDB. **Debo repasar el video pq en una parte me perdí y no pude entender más** (ja-ja-ja).
 
 * 15/08/2018 - Renuevo suscripción a [medium](https://sidval.github.io/dev.web/#/medium) anual. Había probado hasta el 14/08 la suscripción mensual, y me ha llamado la atención la cantidad de contenido de calidad que tiene la plataforma. Hay muchas marcas, y artículos muy -pero muy- buenos, así que vamos a apostar a un año de contenido. Lectura diaria, conocimiento, y nuevos retos que serán publicados en mi [repo de ideas](https://sidval.github.io/SidV/#/ideas/).
