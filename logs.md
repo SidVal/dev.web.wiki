@@ -1,3 +1,5 @@
+31/08/18 - Edición de webs para js, con [este contenido](https://hackernoon.com/50-popular-javascript-open-source-projects-on-github-in-2018-469c11b48b8d); llegué hasta **Parser**.
+
 30/08/18 - Generé un documento separado para la parte del final: [edit: `/curso/final.md`](https://github.com/SidVal/dev.web/blob/master/docs/curso/final.md).
 
 ***
