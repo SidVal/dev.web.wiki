@@ -1,13 +1,25 @@
-31/08/18 - Edición de webs para js, con [este contenido](https://hackernoon.com/50-popular-javascript-open-source-projects-on-github-in-2018-469c11b48b8d); llegué hasta **Parser**.
-
-30/08/18 - Generé un documento separado para la parte del final: [edit: `/curso/final.md`](https://github.com/SidVal/dev.web/blob/master/docs/curso/final.md).
+20/09/2018 - Pasó rápido Septiembre... desde la última clase, el día Martes 11/09 hasta hoy, casi no me he dado cuenta que debía actualizar este log. =)
+  - Estoy ayudando a un compañero de la Diplomatura para presentar su trabajo final.
 
 ***
+19/09/2018 - Recibo respuesta por correo electrónico con devolución sobre el trabajo práctico. 
+  - Aprobé =) 
+  - Paso los detalles en la carpeta del curso: `/c/curso/utn/dw/` (próximamente)
 
-28/08/18 - Última clase. Un laberinto de códigos y explicaciones que no se entendían ni para qué se daban. Lo único claro que salió de ésta clase es cómo y cuándo debía presentarse el trabajo final.
+18/09/2018 - Entrego a las 23:45 hs el trabajo final, después de semanas de desarrollo desde el 08/09/2018 mas o menos que lo empecé a desarrollar. Venía ya pensando en entregar y que me iba a observar las estadísticas del práctico, porque a mi modo de ver no llegué al resultado como debería.
+
+11/19/2018 - el profe brindó una clase virtual -vía Hangouts- de apoyo, y eramos cuatro personas conectadas. Se vio particularmente cada problema y dudas que tenían, se extendió un poco más de una hora la clase de apoyo.
+
+04/09/2018 - Última clase, es la clase 16. Se ve MongoDB, y cómo ejecutar operaciones de consulta a la base de datos con el RoboT de Mongoose. 
+
+31/08/2018 - Edición de webs para js, con [este contenido](https://hackernoon.com/50-popular-javascript-open-source-projects-on-github-in-2018-469c11b48b8d); llegué hasta **Parser**.
+
+30/08/2018 - Generé un documento separado para la parte del final: [edit: `/curso/final.md`](https://github.com/SidVal/dev.web/blob/master/docs/curso/final.md).
+
+28/08/2018 - Última clase. Un laberinto de códigos y explicaciones que no se entendían ni para qué se daban. Lo único claro que salió de ésta clase es cómo y cuándo debía presentarse el trabajo final.
   - Trabajo Final: se presenta versión preliminar el día 18/09, que si está OK, se aprueba y si quedan observaciones lo devuelve para presentarse la versión final el día 25/09.
 
-22/08/18 - Quiero buscar info sobre cómo crear un ABM (cualquier ejemplo) con NodeJS + Angular5.
+22/08/2018 - Quiero buscar info sobre cómo crear un ABM (cualquier ejemplo) con NodeJS + Angular5.
   - En la tarea, me encontré con la palabra "CRUD", y de la [primer lectura](https://fernando-gaitan.com.ar/crud-con-angular-node-js-y-mongodb-parte-1/) que hice sobre el tema, llegué a la conclusión de que CRUD es lo que busco, ya que es: `cómo agregar, listar, modificar y eliminar registros`. 
   - Si pasamos de buscar `abm node angular` a `crud node angular mongodb`, y a la vez le agregamos que queremos los resultados del último mes, en google, las cosas cambian. Para empezar, el término "ABM" es un término en español, así que los resultados en su mayoría son en ese idioma, mientras que buscando el término CRUD, la mayoría de los resultados están en inglés.
   - En este tutorial [Angular Tutorial: Create a CRUD App with Angular CLI and TypeScript](https://adrianmejia.com/blog/2016/10/01/angular-2-tutorial-create-a-crud-app-with-angular-cli-and-typescript/), encontraremos la información que nos falta para cerrar muchos conceptos que en el curso estamos aprendiendo y nunca fueron explicados como debería haber sido. 
