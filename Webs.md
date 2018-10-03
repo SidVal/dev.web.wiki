@@ -1,6 +1,6 @@
 # Webs
 
-## Servidores
+## Hosting
 
 Contenido mudado a [`/c/hosting.md`](https://sidval.github.io/dev.web/#/c/hosting)
 
