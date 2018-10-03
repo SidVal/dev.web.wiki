@@ -180,15 +180,7 @@ Si hay tiempo, es bueno darle una lectura a estas páginas
 
 ## MongoDB
 
-- [What is NoSQL?](https://www.mongodb.com/nosql-explained)
-- [NoSQL The Next Gen Databases](https://medium.com/cosc/nosql-the-next-gen-databases-97d9f49895b8)
-- [Quick Start with Node.JS](http://mongodb.github.io/node-mongodb-native/2.2/quick-start/quick-start/)
-- [Introduction to MongoDB](https://docs.mongodb.com/manual/introduction/)
-- [Reference](https://docs.mongodb.com/manual/reference/)
-- [The SQL vs NoSQL Difference: MySQL vs MongoDB](https://medium.com/xplenty-blog/the-sql-vs-nosql-difference-mysql-vs-mongodb-32c9980e67b2)
-- [Using Promises, async / await with MongoDB](https://medium.com/@rossbulat/using-promises-async-await-with-mongodb-613ed8243900)
-- [Building an async / await Promise Based MongoDB Query Library](https://medium.com/@rossbulat/building-an-async-await-promise-based-mongodb-query-library-7312003b0cf4)
-- [Build a Project Management Tool with Vue.js, node.js and Apollo — Part1](https://medium.com/@kenzotakahashi2/build-a-project-management-software-with-vue-js-and-apollo-part1-d12ee75a7641)
+- Contenido migrado a [`/c/mongodb/`](https://sidval.github.io/dev.web/#/c/mongodb/)
 
 ***
 
@@ -221,7 +213,7 @@ Si hay tiempo, es bueno darle una lectura a estas páginas
 - [Visual Studio Code Can Do That?](https://medium.com/@smashingmag/visual-studio-code-can-do-that-2f33016d7f50)
 - [GraphQL: front-end queries made easy](https://medium.freecodecamp.org/graphql-front-end-queries-made-easy-68e9d9ded283)
 - [Calling all web developers: here’s why you should be using Firefox](https://www.jotform.com/blog/why-use-firefox/)
-- https://devdocs.io/ 
+- https://devdocs.io/ <-- agregar en https://github.com/SidVal/dev.web/blob/20181003/docs/c/README.md#referencias
 - https://redux.js.org/basics
 
 #### SEO
