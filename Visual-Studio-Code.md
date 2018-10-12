@@ -22,6 +22,7 @@ Tener en cuenta [**atajos del teclado**](https://code.visualstudio.com/shortcuts
 * [Node.js tutorial in VS Code](https://code.visualstudio.com/docs/nodejs/nodejs-tutorial)
 * [Using Angular in VS Code](https://code.visualstudio.com/docs/nodejs/angular-tutorial)
 * [Markdown and VS Code](https://code.visualstudio.com/docs/languages/markdown)
+* [10 VS Code Extensions for Frontend Developers in 2018](https://blog.bitsrc.io/top-10-vs-code-extensions-for-frontend-developers-in-2018-7992282db2ca)
 
 ## Extensiones a probar
 
