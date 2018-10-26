@@ -30,6 +30,18 @@ Enlaces para edición del repo:
 - [Personal](https://github.com/SidVal/dev.web/tree/master/docs/personal)
 - [Unidades](https://github.com/SidVal/dev.web/tree/master/docs/u)
 
+### Para recordar
+
+`!> **Time** is money, my friend!`
+
+`?> _TODO_ unit test`
+
+`[link](/demo/ ':ignore title')`
+
+`[link](/demo ':disabled')`
+
+`-[ ] Recoardar que sirve para tareas` :exclamation:
+
 ***
 
 Ésta página se irá editando a medida que el curso avance.
