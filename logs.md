@@ -6,6 +6,7 @@
 25/10/2018 - Ya estamos llegando a finales de Octubre. Mi compañero aprobó también. Ahora en las próximas semanas ya puedo ir a buscar el certificado de la diplomatura. Se realizaron muchos cambios al repositorio: 
   - Se agregaron logos a los temas principales, y enlaces salientes a sitios oficiales.
   - Se agregaron badges con información de github (ejemplo: https://sidval.github.io/dev.web/#/c/jquery/)
+  - Mucho contenido nuevo agregado
 
 20/09/2018 - Pasó rápido Septiembre... desde la última clase, el día Martes 11/09 hasta hoy, casi no me he dado cuenta que debía actualizar este log. =)
   - Estoy ayudando a un compañero de la Diplomatura para presentar su trabajo final.
