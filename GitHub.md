@@ -10,6 +10,13 @@ Se destacará en lista aparte el contenido en español.
 
 ***
 
+## Lecturas
+
+- [Continuous integration and -deployment with GitHub, CircleCI and Kubernetes in Azure](https://medium.com/@aevitas/continuous-integration-and-deployment-with-github-circleci-and-kubernetes-50405716de7c) ☆
+
+***
+
+
 ### Trending
 
 * HTML: [Monthly](https://github.com/trending/html?since=monthly) | [Daily](https://github.com/trending/html?since=daily)
