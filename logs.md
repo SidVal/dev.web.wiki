@@ -1,7 +1,8 @@
-26/10/2018 - Planificado crear un release (no pre-release) con lo siguiente:
-  - Agregar a google webmasters, para saber simplemente si google puede leer el contenido a través de JS.
+31/12/2018 - Se deja de actualizar el log, salvo cambios muuuuuuuuy puntuales (que sean destacables).
 
 ***
+26/10/2018 - Planificado crear un release (no pre-release) con lo siguiente:
+  - Agregar a google webmasters, para saber simplemente si google puede leer el contenido a través de JS.
 
 25/10/2018 - Ya estamos llegando a finales de Octubre. Mi compañero aprobó también. Ahora en las próximas semanas ya puedo ir a buscar el certificado de la diplomatura. Se realizaron muchos cambios al repositorio: 
   - Se agregaron logos a los temas principales, y enlaces salientes a sitios oficiales.
