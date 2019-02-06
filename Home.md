@@ -1,6 +1,10 @@
 # Aprender Desarrollo Web sin morir en el intento
 
-Al costado derecho de ésta página tienes un menú de navegación **---------->**
+Esto es un Wiki de organización del repositorio, pero no es el contenido base que se comunica en el repositorio.
+
+Ingresa aquí para leer el contenido del repo: https://sidval.github.io/dev.web/
+
+Al costado derecho de ésta página tienes un menú de navegación del Wiki **---------->**
 
 ## Aprender GitHub
 
