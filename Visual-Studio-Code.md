@@ -8,7 +8,9 @@
 * Cambiar entre vistas: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd>
 * Paleta de Comandos: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>
 * Abrir Workspace Settings: <kbd>Ctrl</kbd>+<kbd>,</kbd> | Leer sobre [settings](https://code.visualstudio.com/docs/getstarted/settings)
-* En `CSS`, si presionas <kbd>Ctrl</kbd>+<kbd>Shif</kbd>t+<kbd>O</kbd> ...
+* Editando `HTML`, si seleccionas líneas y presionas <kbd>Ctrl</kbd>+<kbd>K</kbd> y <kbd>Ctrl</kbd>+<kbd>C</kbd>, se comenta la selección.
+  * Para deshacer lo anterior (el comentario), presionar <kbd>Ctrl</kbd>+<kbd>K</kbd> y <kbd>Ctrl</kbd>+<kbd>U</kbd>
+* En `CSS`, si presionas <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd> ...
 
 Tener en cuenta [**atajos del teclado**](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf)
 
