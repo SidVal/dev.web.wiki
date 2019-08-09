@@ -48,4 +48,6 @@ Enlaces para edición del repo:
 
 ***
 
-Ésta página se irá editando a medida que el curso avance.
+Ésta página se irá editando a medida que el curso avance. Cof, cof, el curso ya terminó y puedes ver el resultado del [trabajo final presentado](https://sidval.github.io/dev.web/#/curso/utn/dw/final).
+
+Sin embargo, como mi sed de conocimientos web nunca termina, el proyecto de mantener un repositorio web con todo lo aprendido siempre continuará. 
