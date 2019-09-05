@@ -1,3 +1,7 @@
+04/09/2019 - Arranco un nuevo curso, pero no pretendo crear un nuevo repositorio sobre él pues **sobre Photoshop** no se puede pasar código, pero sí TIPS, y cosas importantes que creo que puedo usar a futuro. _[Readme nuevo](https://github.com/SidVal/dev.web/blob/201909v2/docs/curso/iff/README.md) a editar_.
+
+***
+
 31/12/2018 - Se deja de actualizar el log, salvo cambios muuuuuuuuy puntuales (que sean destacables).
 
 ***
