@@ -1,10 +1,12 @@
-04/09/2019 - Arranco un nuevo curso, pero no pretendo crear un nuevo repositorio sobre él pues **sobre Photoshop** no se puede pasar código, pero sí TIPS, y cosas importantes que creo que puedo usar a futuro. _[Readme nuevo](https://github.com/SidVal/dev.web/blob/201909v2/docs/curso/iff/README.md) a editar_.
+02/11/2019 - Arranco cursos en plataforma: [UNCordobaX](https://edx.campusvirtual.unc.edu.ar/courses)
+
 
 ***
+
+04/09/2019 - Arranco un nuevo curso, pero no pretendo crear un nuevo repositorio sobre él pues **sobre Photoshop** no se puede pasar código, pero sí TIPS, y cosas importantes que creo que puedo usar a futuro. _[Readme nuevo](https://github.com/SidVal/dev.web/blob/master/docs/curso/iff/README.md) a editar_.
 
 31/12/2018 - Se deja de actualizar el log, salvo cambios muuuuuuuuy puntuales (que sean destacables).
 
-***
 26/10/2018 - Planificado crear un release (no pre-release) con lo siguiente:
   - Agregar a google webmasters, para saber simplemente si google puede leer el contenido a través de JS.
 
