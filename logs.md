@@ -1,4 +1,5 @@
 * 12/04/2020 - Se editó release, y se actualizan roadmaps de contenido.
+  - A fin de mes arranco curso de `JS` básico.
 
 ***
 
