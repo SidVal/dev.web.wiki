@@ -1,43 +1,43 @@
-12/04/2020 - Se editó release, y se actualizan roadmaps de contenido.
+* 12/04/2020 - Se editó release, y se actualizan roadmaps de contenido.
 
 ***
 
-02/11/2019 - Arranco cursos en plataforma: [UNCordobaX](https://edx.campusvirtual.unc.edu.ar/courses), ver contenido en [Conocimientos: Cursos](https://sidval.github.io/conocimientos/#/cursos/)
+* 02/11/2019 - Arranco cursos en plataforma: [UNCordobaX](https://edx.campusvirtual.unc.edu.ar/courses), ver contenido en [Conocimientos: Cursos](https://sidval.github.io/conocimientos/#/cursos/)
 
-04/09/2019 - Arranco un nuevo curso, pero no pretendo crear un nuevo repositorio sobre él pues **sobre Photoshop** no se puede pasar código, pero sí TIPS, y cosas importantes que creo que puedo usar a futuro. El repositorio sobre este curso se envió a la parte de [Conocimientos: Curso Photoshop](https://sidval.github.io/conocimientos/#/cursos/photoshop/iff/).
+* 04/09/2019 - Arranco un nuevo curso, pero no pretendo crear un nuevo repositorio sobre él pues **sobre Photoshop** no se puede pasar código, pero sí TIPS, y cosas importantes que creo que puedo usar a futuro. El repositorio sobre este curso se envió a la parte de [Conocimientos: Curso Photoshop](https://sidval.github.io/conocimientos/#/cursos/photoshop/iff/).
 
-31/12/2018 - Se deja de actualizar el log, salvo cambios muuuuuuuuy puntuales (que sean destacables).
+* 31/12/2018 - Se deja de actualizar el log, salvo cambios muuuuuuuuy puntuales (que sean destacables).
 
-26/10/2018 - Planificado crear un release (no pre-release) con lo siguiente:
+* 26/10/2018 - Planificado crear un release (no pre-release) con lo siguiente:
   - Agregar a google webmasters, para saber simplemente si google puede leer el contenido a través de JS.
 
-25/10/2018 - Ya estamos llegando a finales de Octubre. Mi compañero aprobó también. Ahora en las próximas semanas ya puedo ir a buscar el certificado de la diplomatura. Se realizaron muchos cambios al repositorio: 
+* 25/10/2018 - Ya estamos llegando a finales de Octubre. Mi compañero aprobó también. Ahora en las próximas semanas ya puedo ir a buscar el certificado de la diplomatura. Se realizaron muchos cambios al repositorio: 
   - Se agregaron logos a los temas principales, y enlaces salientes a sitios oficiales.
   - Se agregaron badges con información de github (ejemplo: https://sidval.github.io/dev.web/#/c/jquery/)
   - Se re-estructuró el directorio completo para `/curso/`
   - Mucho contenido nuevo agregado
 
-20/09/2018 - Pasó rápido Septiembre... desde la última clase, el día Martes 11/09 hasta hoy, casi no me he dado cuenta que debía actualizar este log. =)
+* 20/09/2018 - Pasó rápido Septiembre... desde la última clase, el día Martes 11/09 hasta hoy, casi no me he dado cuenta que debía actualizar este log. =)
   - Estoy ayudando a un compañero de la Diplomatura para presentar su trabajo final.
 
-19/09/2018 - Recibo respuesta por correo electrónico con devolución sobre el trabajo práctico. 
+* 19/09/2018 - Recibo respuesta por correo electrónico con devolución sobre el trabajo práctico. 
   - Aprobé =) 
   - Paso los detalles en la carpeta del curso: `/c/curso/utn/dw/` (próximamente)
 
-18/09/2018 - Entrego a las 23:45 hs el trabajo final, después de semanas de desarrollo desde el 08/09/2018 mas o menos que lo empecé a desarrollar. Venía ya pensando en entregar y que me iba a observar las estadísticas del práctico, porque a mi modo de ver no llegué al resultado como debería.
+* 18/09/2018 - Entrego a las 23:45 hs el trabajo final, después de semanas de desarrollo desde el 08/09/2018 mas o menos que lo empecé a desarrollar. Venía ya pensando en entregar y que me iba a observar las estadísticas del práctico, porque a mi modo de ver no llegué al resultado como debería.
 
-11/19/2018 - el profe brindó una clase virtual -vía Hangouts- de apoyo, y eramos cuatro personas conectadas. Se vio particularmente cada problema y dudas que tenían, se extendió un poco más de una hora la clase de apoyo.
+* 11/19/2018 - el profe brindó una clase virtual -vía Hangouts- de apoyo, y eramos cuatro personas conectadas. Se vio particularmente cada problema y dudas que tenían, se extendió un poco más de una hora la clase de apoyo.
 
-04/09/2018 - Última clase, es la clase 16. Se ve MongoDB, y cómo ejecutar operaciones de consulta a la base de datos con el RoboT de Mongoose. 
+* 04/09/2018 - Última clase, es la clase 16. Se ve MongoDB, y cómo ejecutar operaciones de consulta a la base de datos con el RoboT de Mongoose. 
 
-31/08/2018 - Edición de webs para js, con [este contenido](https://hackernoon.com/50-popular-javascript-open-source-projects-on-github-in-2018-469c11b48b8d); llegué hasta **Parser**.
+* 31/08/2018 - Edición de webs para js, con [este contenido](https://hackernoon.com/50-popular-javascript-open-source-projects-on-github-in-2018-469c11b48b8d); llegué hasta **Parser**.
 
-30/08/2018 - Generé un documento separado para la parte del final: [edit: `/curso/final.md`](https://github.com/SidVal/dev.web/blob/master/docs/curso/final.md).
+* 30/08/2018 - Generé un documento separado para la parte del final: [edit: `/curso/final.md`](https://github.com/SidVal/dev.web/blob/master/docs/curso/final.md).
 
-28/08/2018 - Última clase. Un laberinto de códigos y explicaciones que no se entendían ni para qué se daban. Lo único claro que salió de ésta clase es cómo y cuándo debía presentarse el trabajo final.
+* 28/08/2018 - Última clase. Un laberinto de códigos y explicaciones que no se entendían ni para qué se daban. Lo único claro que salió de ésta clase es cómo y cuándo debía presentarse el trabajo final.
   - Trabajo Final: se presenta versión preliminar el día 18/09, que si está OK, se aprueba y si quedan observaciones lo devuelve para presentarse la versión final el día 25/09.
 
-22/08/2018 - Quiero buscar info sobre cómo crear un ABM (cualquier ejemplo) con NodeJS + Angular5.
+* 22/08/2018 - Quiero buscar info sobre cómo crear un ABM (cualquier ejemplo) con NodeJS + Angular5.
   - En la tarea, me encontré con la palabra "CRUD", y de la [primer lectura](https://fernando-gaitan.com.ar/crud-con-angular-node-js-y-mongodb-parte-1/) que hice sobre el tema, llegué a la conclusión de que CRUD es lo que busco, ya que es: `cómo agregar, listar, modificar y eliminar registros`. 
   - Si pasamos de buscar `abm node angular` a `crud node angular mongodb`, y a la vez le agregamos que queremos los resultados del último mes, en google, las cosas cambian. Para empezar, el término "ABM" es un término en español, así que los resultados en su mayoría son en ese idioma, mientras que buscando el término CRUD, la mayoría de los resultados están en inglés.
   - En este tutorial [Angular Tutorial: Create a CRUD App with Angular CLI and TypeScript](https://adrianmejia.com/blog/2016/10/01/angular-2-tutorial-create-a-crud-app-with-angular-cli-and-typescript/), encontraremos la información que nos falta para cerrar muchos conceptos que en el curso estamos aprendiendo y nunca fueron explicados como debería haber sido. 
@@ -54,7 +54,7 @@
 
 
 
-21/08/2018 - La clase 15, arrancó copiando la clase 14, y explicando los `js` que se usaban. Luego fue agregándole funcionalidades para agregar cosas a la lista que se guardaban en MongoDB. **Debo repasar el video pq en una parte me perdí y no pude entender más** (ja-ja-ja).
+* 21/08/2018 - La clase 15, arrancó copiando la clase 14, y explicando los `js` que se usaban. Luego fue agregándole funcionalidades para agregar cosas a la lista que se guardaban en MongoDB. **Debo repasar el video pq en una parte me perdí y no pude entender más** (ja-ja-ja).
 
 * 15/08/2018 - Renuevo suscripción a [medium](https://sidval.github.io/dev.web/#/medium) anual. Había probado hasta el 14/08 la suscripción mensual, y me ha llamado la atención la cantidad de contenido de calidad que tiene la plataforma. Hay muchas marcas, y artículos muy -pero muy- buenos, así que vamos a apostar a un año de contenido. Lectura diaria, conocimiento, y nuevos retos que serán publicados en mi [repo de ideas](https://sidval.github.io/SidV/#/ideas/).
   - Curación hasta [**fullstack**](https://sidval.github.io/dev.web/#/c/fullstack) de éste [interesante artículo](https://codeburst.io/the-ultimate-guide-to-learning-full-stack-web-development-in-6-months-for-30-72b3854a7458).
