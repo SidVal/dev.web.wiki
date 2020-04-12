@@ -1,9 +1,10 @@
-02/11/2019 - Arranco cursos en plataforma: [UNCordobaX](https://edx.campusvirtual.unc.edu.ar/courses)
-
+12/04/2020 - Se editó release, y se actualizan roadmaps de contenido.
 
 ***
 
-04/09/2019 - Arranco un nuevo curso, pero no pretendo crear un nuevo repositorio sobre él pues **sobre Photoshop** no se puede pasar código, pero sí TIPS, y cosas importantes que creo que puedo usar a futuro. _[Readme nuevo](https://github.com/SidVal/dev.web/blob/master/docs/curso/iff/README.md) a editar_.
+02/11/2019 - Arranco cursos en plataforma: [UNCordobaX](https://edx.campusvirtual.unc.edu.ar/courses), ver contenido en [Conocimientos: Cursos](https://sidval.github.io/conocimientos/#/cursos/)
+
+04/09/2019 - Arranco un nuevo curso, pero no pretendo crear un nuevo repositorio sobre él pues **sobre Photoshop** no se puede pasar código, pero sí TIPS, y cosas importantes que creo que puedo usar a futuro. El repositorio sobre este curso se envió a la parte de [Conocimientos: Curso Photoshop](https://sidval.github.io/conocimientos/#/cursos/photoshop/iff/).
 
 31/12/2018 - Se deja de actualizar el log, salvo cambios muuuuuuuuy puntuales (que sean destacables).
 
