@@ -1,7 +1,13 @@
-* 12/04/2020 - Se editó release, y se actualizan roadmaps de contenido.
-  - A fin de mes arranco curso de `JS` básico.
+* 01/05/2020 - Quería un [syntax-highlighting](https://github.com/topics/syntax-highlighting) de código que me permita mostrar el código `JS` de las prácticas, o tareas., así que después de una horas investigando y probando varios códigos, terminé con [Rainbow](https://github.com/ccampbell/rainbow) - El mismo no está mantenido, y la última edición que tuvo fue en 2018; pero me gustó que es simple, y muy liviano.
 
 ***
+
+* 29/04/2020 - Clase a clase voy creando una página HTML de cero donde expongo lo que voy aprendiendo en `JS`, que aún es muy básico. El tema es que el código HTML arrancó de cero, y ya metí Bootstrap porque el CSS plano es horrible si debe arrancar totalmente de cero, imaginate que editar cada elemento de la web, es un perno. Así que partiendo de Bootstrap para que tenga márgenes, y títulos potentes.
+
+* 27/04/2020 - Arrancamos la primer clase del Curso JS básico
+
+* 12/04/2020 - Se editó release, y se actualizan roadmaps de contenido.
+  - A fin de mes arranco curso de `JS` básico.
 
 * 02/11/2019 - Arranco cursos en plataforma: [UNCordobaX](https://edx.campusvirtual.unc.edu.ar/courses), ver contenido en [Conocimientos: Cursos](https://sidval.github.io/conocimientos/#/cursos/)
 
