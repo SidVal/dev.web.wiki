@@ -1,6 +1,10 @@
-* 01/05/2020 - Quería un [syntax-highlighting](https://github.com/topics/syntax-highlighting) de código que me permita mostrar el código `JS` de las prácticas, o tareas., así que después de una horas investigando y probando varios códigos, terminé con [Rainbow](https://github.com/ccampbell/rainbow) - El mismo no está mantenido, y la última edición que tuvo fue en 2018; pero me gustó que es simple, y muy liviano.
+* 11/07/2020 - Se creó página de [UX](https://github.com/SidVal/dev.web/wiki/UX), para mejorar performance y accesibilidad de las páginas.
 
 ***
+
+* 01/07/2020 - Se creó página de "[Códigos Rápidos](https://github.com/SidVal/dev.web/wiki/C%C3%B3digos-R%C3%A1pidos)" en la Wiki, para no tener que buscar en otras páginas web ciertos códigos -cortos.
+
+* 01/05/2020 - Quería un [syntax-highlighting](https://github.com/topics/syntax-highlighting) de código que me permita mostrar el código `JS` de las prácticas, o tareas., así que después de una horas investigando y probando varios códigos, terminé con [Rainbow](https://github.com/ccampbell/rainbow) - El mismo no está mantenido, y la última edición que tuvo fue en 2018; pero me gustó que es simple, y muy liviano.
 
 * 29/04/2020 - Clase a clase voy creando una página HTML de cero donde expongo lo que voy aprendiendo en `JS`, que aún es muy básico. El tema es que el código HTML arrancó de cero, y ya metí Bootstrap porque el CSS plano es horrible si debe arrancar totalmente de cero, imaginate que editar cada elemento de la web, es un perno. Así que partiendo de Bootstrap para que tenga márgenes, y títulos potentes.
 
