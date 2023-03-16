@@ -1,7 +1,5 @@
 Es realmente impresionante lo que ésta comunidad logra., y la cantidad de información que tiene el sitio web github.com
 
->Recomiendo usar [Octobox](https://octobox.io/) para obtener todas las notificaciones de GitHub en un solo lugar.
-
 Ésta wiki intentará curar contenido, no a modo de Awesome List, pero se irá depurando y ampliando a medida que vaya avanzando en el curso. Al final del curso veré si hago una "Awesome List" o qué sale de todo ésto.
 
 Como la mayor parte del contenido está en inglés, la siguiente lista de enlaces será en dicho idioma.
