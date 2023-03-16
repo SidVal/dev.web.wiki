@@ -8,20 +8,9 @@ Al costado derecho de ésta página tienes un menú de navegación del Wiki **--
 
 ## Aprender GitHub
 
-Si te interesa toda esta movida de la programación, la comunidad GitHub es todo ésto que estás leyendo y mucho más. Te invito a un [**curso gratis en español, para que aprendas a usar GitHub**](https://services.github.com/on-demand/intro-to-github/es/).
-
-### A quién seguir
-
-* [Gurús **JavaScript** de Argentina](http://git-awards.com/users?country=argentina&language=javascript)
-* [Gurús **CSS** de Argentina](http://git-awards.com/users?country=argentina&language=css)
-* [Gurús **TypeScript** de Argentina](http://git-awards.com/users?country=argentina&language=typescript)
-* [Gurús **HTML** de Argentina](http://git-awards.com/users?country=argentina&language=html)
-
-Otros:
-
-* [Top Javascript GitHub developers worldwide](http://git-awards.com/users?language=javascript)
-* [Top Css GitHub developers worldwide](http://git-awards.com/users?language=css)
-* [Badges de GitHub](https://github.com/badges/shields)
+Si te interesa toda esta movida de la programación, la comunidad GitHub es todo ésto que estás leyendo y mucho más. 
+Aún en los primeros pasos como programador, recomiendo que vayas creando una cuenta y un repositorio para las pruebas.
+No vas a entender nada al principio, pero luego verás que es muchísimo más fácil de lo que parece.
 
 ***
 
@@ -44,10 +33,10 @@ Enlaces para edición del repo:
 
 `[link](/demo ':disabled')`
 
-`-[ ] Recoardar que sirve para tareas` :exclamation:
+`-[ ] Recordar que sirve para tareas` :exclamation:
 
 ***
 
-Ésta página se irá editando a medida que el curso avance. Cof, cof, el curso ya terminó y puedes ver el resultado del [trabajo final presentado](https://sidval.github.io/dev.web/#/curso/utn/dw/final).
+Cof, cof, el curso ya terminó y puedes ver el resultado del [trabajo final presentado](https://sidval.github.io/dev.web/#/curso/utn/dw/final).
 
 Sin embargo, como mi sed de conocimientos web nunca termina, el proyecto de mantener un repositorio web con todo lo aprendido siempre continuará. 
