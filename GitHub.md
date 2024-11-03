@@ -8,6 +8,9 @@ Se destacará en lista aparte el contenido en español.
 ## Reglas en GitHub
 [![Reglas en GitHub](https://cdn-images-1.medium.com/max/800/1*dZeIODNyQ9o6IfFLaTxksg.png)](https://medium.freecodecamp.org/follow-these-simple-rules-and-youll-become-a-git-and-github-master-e1045057468f)
 
+## Git Cheat Sheet
+- [Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf)
+
 ***
 
 ## Lecturas
