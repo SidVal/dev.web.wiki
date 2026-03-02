@@ -1,6 +1,10 @@
 ## Historia
 
 > Te cuento algo, a raíz de mi canal de LocademiaCripto en youtube me ha escrito una persona de Venezuela por telegram, a ver si yo podría ayudarle a retirar un dinero que tiene en bitget. Cuando me pasa capturas, veo, 500 dolares en USDT en red Tron; Y 0.6 de gas en tron, me explica que necesita más gas para retirar USDT. Empecé a desconfiar... Así que le dije que me pase la trxID de un movimiento que tenía, y lo analicé vía la tron-chain el scan de movimientos, llegué a su billetera (su supuesta billetera). Parece que la cuenta tiene permisos cedidos, mala señal. Voy viendo que, a medida que recibe TRX, la misma billetera hace movimientos de salida hacia otra wallet. Le preugnto al usuario si es conciente de eso, y me dice que él no está haciendo nada. Entonces, caigo en la cuenta de que esta wallet debe ser de esas que son un sistema para captar bobos, que quieran retirar el USDT, mandan gas, y automáticamente el sistema lo drena a otra wallets, dejando al usuario interesado siempre en falta de gas
+> 
+> Todo muy lindo en la teoría pero en la práctica Blockchain es un animal distinto. Creo que prefiero tercerizar el servicio antes que tener que aprender sobre programar blockchain :) 
+> 
+> Cierro esta etapa el 2/03/26
 
 ## Análisis
 
