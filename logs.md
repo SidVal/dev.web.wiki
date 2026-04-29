@@ -1,8 +1,10 @@
+* 29/04/2026 - El curso blockchain no era para mi ... no sé aún si las causas eran personales o que el profe realmente no sincronizó con mi mente. No me gustó nada. Demasiado técnico y aburrido. Se fueron mis sueños de crear un contrato inteligente (al menos con mis propias manos).
+
+***
+
 * 24/09/2025 - IMPRESIONANTE cómo vuela el tiempo! Más de 5 años pasaron hasta que actualizo esto. Se me cruzó un curso de **Blockchain** con 60% OFF en [`EducaciónIT: blockchain`](https://www.educacionit.com/cursos-de-blockchain). 
   - Actualizo capturas de [`roadmap.sh`](https://roadmap.sh/signup?rc=68d3f09dd7b6adb66d8e14e3) y también agrego [enlaces de invitación](https://roadmap.sh/signup?rc=68d3f09dd7b6adb66d8e14e3) a esa web <-- ha cambiado muchísimo y tiene desde siempre información exquisita.
   - Se crea `/c/blockchain` con `readme.md` y toda la estructura.
-
-***
 
 * 11/07/2020 - Se creó página de [UX](https://github.com/SidVal/dev.web/wiki/UX), para mejorar performance y accesibilidad de las páginas.
 
